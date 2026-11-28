@@ -11,6 +11,41 @@
   "items": [
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-28"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Brief instruction durably improves students’ generative AI prompting skills but not academic performance",
+            "url": "https://www.nature.com/articles/s41598-026-81859-2"
+          },
+          {
+            "kind": "primary",
+            "title": "Bridging GenAI policy and practice: Brief instruction improves learning-oriented prompting in an introductory programming course",
+            "url": "https://arxiv.org/abs/2602.16033"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 28 accepted journal publication reports persistent prompting improvements and no between-condition final-exam difference, following an earlier preprint.\n\nVerified development date: 2026-11-28 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Brief instruction durably improves students’ generative AI prompting skills but not academic performance — https://www.nature.com/articles/s41598-026-81859-2\nEvidence: Bridging GenAI policy and practice: Brief instruction improves learning-oriented prompting in an introductory programming course — https://arxiv.org/abs/2602.16033",
+      "date_published": "2026-11-28T14:29:33Z",
+      "external_url": "https://www.nature.com/articles/s41598-026-81859-2",
+      "id": "urn:rase:ai:record:RSI-REC-c71e94998f67e1df380a0731",
+      "summary": "The November 28 accepted journal publication reports persistent prompting improvements and no between-condition final-exam difference, following an earlier preprint.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Prompting-instruction trial published in Scientific Reports",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/learning-oriented-genai-prompting-instruction-study"
+    },
+    {
+      "_rase": {
         "event_type": "public_release",
         "original_event_date": {
           "certainty": "verified",
@@ -38,6 +73,86 @@
       ],
       "title": "AWS announces Neptune Graph Sessions availability",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/amazon-neptune-graph-sessions"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-27"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "FoxBrain v2.1: HHRI model and Taiwan Sovereign AI Benchmark report",
+            "url": "https://hhri.foxconn.com/en/news/679"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 27 issuer publication describes a 31B model and Taiwan-specific evaluation; it does not establish first public access or general commercial availability.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: FoxBrain v2.1: HHRI model and Taiwan Sovereign AI Benchmark report — https://hhri.foxconn.com/en/news/679",
+      "date_published": "2026-11-28T14:29:33Z",
+      "external_url": "https://hhri.foxconn.com/en/news/679",
+      "id": "urn:rase:ai:record:RSI-REC-a923d276b9fe055b150364b0",
+      "summary": "The November 27 issuer publication describes a 31B model and Taiwan-specific evaluation; it does not establish first public access or general commercial availability.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "HHRI publishes its FoxBrain v2.1 model and benchmark account",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/foxbrain-v2-1"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-27"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release)",
+            "url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Navi maker project page",
+            "url": "https://technology.robbyant.com/lingbot-navi"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Navi maker repository",
+            "url": "https://github.com/Robbyant/lingbot-navi"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Navi current maker README",
+            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/README.md"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Navi source-code license",
+            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/LICENSE"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 27 issuer announcement describes reusable spatial memory for navigation, following the repository’s November 26 resource release.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release) — https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726\nEvidence: LingBot-Navi maker project page — https://technology.robbyant.com/lingbot-navi\nEvidence: LingBot-Navi maker repository — https://github.com/Robbyant/lingbot-navi\nEvidence: LingBot-Navi current maker README — https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/README.md\nEvidence: LingBot-Navi source-code license — https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/LICENSE",
+      "date_published": "2026-11-28T14:29:33Z",
+      "external_url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726",
+      "id": "urn:rase:ai:record:RSI-REC-d4484fad7a277acbad861ec9",
+      "summary": "The November 27 issuer announcement describes reusable spatial memory for navigation, following the repository’s November 26 resource release.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Robbyant announces LingBot-Navi research",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/lingbot-navi"
     },
     {
       "_rase": {
@@ -86,6 +201,41 @@
     },
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-27"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Safe, automated bug discovery and fixing with Prospero",
+            "url": "https://nullprogram.com/blog/2026/11/27/"
+          },
+          {
+            "kind": "primary",
+            "title": "Prospero: a new coding harness for a more civilized age",
+            "url": "https://nullprogram.com/blog/2026/10/31/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 27 article describes the developer's containment and relay design. This dates publication of the account, not the October 31 harness introduction or a new availability milestone.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Safe, automated bug discovery and fixing with Prospero — https://nullprogram.com/blog/2026/11/27/\nEvidence: Prospero: a new coding harness for a more civilized age — https://nullprogram.com/blog/2026/10/31/",
+      "date_published": "2026-11-28T14:29:33Z",
+      "external_url": "https://nullprogram.com/blog/2026/11/27/",
+      "id": "urn:rase:ai:record:RSI-REC-bc0f08826cb71d0f079f1f1d",
+      "summary": "The November 27 article describes the developer's containment and relay design. This dates publication of the account, not the October 31 harness introduction or a new availability milestone.",
+      "tags": [
+        "AI software development & programming"
+      ],
+      "title": "Prospero developer publishes a container-based fuzzing workflow",
+      "url": "https://rasesolutions.com/ai/ai-software-development-programming/prospero-container-based-fuzzing-technical-account"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -123,6 +273,61 @@
       ],
       "title": "ITA publishes on-demand SI export consortium notice",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/american-si-exports-program-on-demand-consortia-notice"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-27"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release)",
+            "url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Map 2.0 maker project page",
+            "url": "https://technology.robbyant.com/lingbot-map-v2"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Map 2.0 maker repository",
+            "url": "https://github.com/Robbyant/lingbot-map-v2"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Map 2.0 current maker README",
+            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/README.md"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Map 2.0 original-code license",
+            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/LICENSE.txt"
+          },
+          {
+            "kind": "primary",
+            "title": "LingBot-Map 2.0 third-party notices",
+            "url": "https://github.com/Robbyant/lingbot-map-v2/blob/main/LICENSES/THIRD_PARTY.md"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 27 issuer notice introduces the mapping research; project documentation distinguishes the gated causal base from the GCR report system.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release) — https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726\nEvidence: LingBot-Map 2.0 maker project page — https://technology.robbyant.com/lingbot-map-v2\nEvidence: LingBot-Map 2.0 maker repository — https://github.com/Robbyant/lingbot-map-v2\nEvidence: LingBot-Map 2.0 current maker README — https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/README.md\nEvidence: LingBot-Map 2.0 original-code license — https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/LICENSE.txt\nEvidence: LingBot-Map 2.0 third-party notices — https://github.com/Robbyant/lingbot-map-v2/blob/main/LICENSES/THIRD_PARTY.md",
+      "date_published": "2026-11-28T14:29:33Z",
+      "external_url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726",
+      "id": "urn:rase:ai:record:RSI-REC-21553f813f5e01d6d808fad1",
+      "summary": "The November 27 issuer notice introduces the mapping research; project documentation distinguishes the gated causal base from the GCR report system.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Robbyant announces LingBot-Map 2.0 research",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/lingbot-map-2-0"
     },
     {
       "_rase": {
@@ -208,6 +413,41 @@
       ],
       "title": "NEURA and Aragón announce the planned Physical AI hub",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/neura-gym-aragon-planned-physical-ai-hub"
+    },
+    {
+      "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-26"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "What’s new - AWS DevOps Agent",
+            "url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html"
+          },
+          {
+            "kind": "primary",
+            "title": "Autonomous incident response - AWS DevOps Agent: Fast agent",
+            "url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "AWS dates Fast agent to November 26. It runs alongside an investigation with narrower tools, labels its result Preliminary, and does not propose mitigation. Its runtime adds investigation time; the final cause may differ.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: What’s new - AWS DevOps Agent — https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\nEvidence: Autonomous incident response - AWS DevOps Agent: Fast agent — https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html",
+      "date_published": "2026-11-28T14:29:33Z",
+      "external_url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html",
+      "id": "urn:rase:ai:record:RSI-REC-e665bfad90a640053e1d47fd",
+      "summary": "AWS dates Fast agent to November 26. It runs alongside an investigation with narrower tools, labels its result Preliminary, and does not propose mitigation. Its runtime adds investigation time; the final cause may differ.",
+      "tags": [
+        "Autonomous agents, MCP & workflow automation"
+      ],
+      "title": "AWS documents Fast agent preliminary incident analysis",
+      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/aws-devops-agent-fast-agent-investigations"
     },
     {
       "_rase": {
@@ -1513,208 +1753,6 @@
       ],
       "title": "Nature Human Behaviour publishes a review of evidence on AI’s human effects",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/review-of-empirical-evidence-on-ai-s-effects-on-people"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Bedrock runtime support for Daybreak Red in GovCloud",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Eligible customers can access Daybreak Red: GPT-5.6 Cyber through the Amazon Bedrock runtime endpoint using a US Gov Geo inference profile.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: Bedrock runtime support for Daybreak Red in GovCloud — https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/gpt-daybreak-red-runtime-govcloud/",
-      "id": "urn:rase:ai:record:RSI-REC-d9d1be5249fd73713328ec68",
-      "summary": "Eligible customers can access Daybreak Red: GPT-5.6 Cyber through the Amazon Bedrock runtime endpoint using a US Gov Geo inference profile.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Daybreak Red gains a bedrock-runtime route in AWS GovCloud",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/daybreak-red-bedrock-runtime-access-in-aws-govcloud"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Codex CLI 0.172.0 release notes",
-            "url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0"
-          },
-          {
-            "kind": "primary",
-            "title": "OpenAI Codex 0.172.0 release metadata",
-            "url": "https://api.github.com/repos/openai/codex/releases/tags/rust-v0.172.0"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "reviewed_event_publication"
-      },
-      "content_text": "The stable CLI update adds thread navigation and supported per-tool approval-reviewer settings.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-17T20:57:41Z.\nPublic content reviewed/published: 2026-11-24T14:32:03Z.\nEvidence: Codex CLI 0.172.0 release notes — https://github.com/openai/codex/releases/tag/rust-v0.172.0\nEvidence: OpenAI Codex 0.172.0 release metadata — https://api.github.com/repos/openai/codex/releases/tags/rust-v0.172.0",
-      "date_modified": "2026-11-24T14:32:03Z",
-      "date_published": "2026-11-17T20:57:41Z",
-      "external_url": "https://github.com/openai/codex/releases/tag/rust-v0.172.0",
-      "id": "urn:rase:ai:record:RSI-P-071",
-      "summary": "The stable CLI update adds thread navigation and supported per-tool approval-reviewer settings.",
-      "tags": [
-        "AI software development & programming"
-      ],
-      "title": "OpenAI publishes Codex CLI 0.172.0",
-      "url": "https://rasesolutions.com/ai/ai-software-development-programming/openai-codex-cli"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Calibration inversion and data-freshness characterize AI reliability in indeterminate domains",
-            "url": "https://www.nature.com/articles/s41598-026-80543-9"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "A descriptive evaluation finds point forecasts and stated uncertainty can behave differently in consumer AI interfaces.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-24T14:32:04Z.\nEvidence: Calibration inversion and data-freshness characterize AI reliability in indeterminate domains — https://www.nature.com/articles/s41598-026-80543-9",
-      "date_published": "2026-11-24T14:32:04Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-80543-9",
-      "id": "urn:rase:ai:record:RSI-REC-070148d4512521c65f9397d3",
-      "summary": "A descriptive evaluation finds point forecasts and stated uncertainty can behave differently in consumer AI interfaces.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Accepted study separates forecast accuracy from confidence-interval reliability",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/ai-forecast-calibration-and-data-freshness-study"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Databricks November2026 release notes",
-            "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november"
-          },
-          {
-            "kind": "primary",
-            "title": "Convert SQL and ETL pipelines with Genie Migrate",
-            "url": "https://docs.databricks.com/aws/en/migration/genie-migrate/convert"
-          },
-          {
-            "kind": "primary",
-            "title": "Genie Migrate overview and requirements",
-            "url": "https://docs.databricks.com/aws/en/migration/genie-migrate/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Databricks marked conversion of SQL Server and Azure Synapse dedicated-pool T-SQL scripts into Lakeflow pipelines generally available.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: Databricks November2026 release notes — https://docs.databricks.com/aws/en/release-notes/product/2026/november\nEvidence: Convert SQL and ETL pipelines with Genie Migrate — https://docs.databricks.com/aws/en/migration/genie-migrate/convert\nEvidence: Genie Migrate overview and requirements — https://docs.databricks.com/aws/en/migration/genie-migrate/",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://docs.databricks.com/aws/en/release-notes/product/2026/november",
-      "id": "urn:rase:ai:record:RSI-REC-5d0263e5a04d1258a7daba66",
-      "summary": "Databricks marked conversion of SQL Server and Azure Synapse dedicated-pool T-SQL scripts into Lakeflow pipelines generally available.",
-      "tags": [
-        "AI software development & programming"
-      ],
-      "title": "Genie Migrate promotes T-SQL-to-Lakeflow conversion to GA",
-      "url": "https://rasesolutions.com/ai/ai-software-development-programming/genie-migrate-t-sql-to-lakeflow-pipelines"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Bigwave Robotics Validates a Bipedal Humanoid on a Live Automotive Parts Line",
-            "url": "https://us.bigwaverobotics.com/investors/news/RKGuvR96jlmIkTbVccTq"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Bigwave reports connected machine-tending, walking and stacking tasks at a Korean automotive-parts site. This dates its vendor-reported validation announcement, not general product availability.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-24T14:32:03Z.\nEvidence: Bigwave Robotics Validates a Bipedal Humanoid on a Live Automotive Parts Line — https://us.bigwaverobotics.com/investors/news/RKGuvR96jlmIkTbVccTq",
-      "date_published": "2026-11-24T14:32:03Z",
-      "external_url": "https://us.bigwaverobotics.com/investors/news/RKGuvR96jlmIkTbVccTq",
-      "id": "urn:rase:ai:record:RSI-REC-3f2b9af80cd1c186d4a51eae",
-      "summary": "Bigwave reports connected machine-tending, walking and stacking tasks at a Korean automotive-parts site. This dates its vendor-reported validation announcement, not general product availability.",
-      "tags": [
-        "Robotics, humanoids, household robots & physical AI"
-      ],
-      "title": "Bigwave reports a walking humanoid handling parts on an existing factory line",
-      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/bigwave-bipedal-factory-line-validation"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Claude MCP skills and interactive tasks announcement",
-            "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
-          },
-          {
-            "kind": "primary",
-            "title": "Claude Code MCP client reference",
-            "url": "https://code.claude.com/docs/en/mcp"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "reviewed_event_publication"
-      },
-      "content_text": "Claude adds Skills over MCP in public beta; Tasks and Elicitation are generally available for eligible plans, with organizational rollout limits.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-17T20:57:40Z.\nPublic content reviewed/published: 2026-11-25T14:24:34Z.\nEvidence: Claude MCP skills and interactive tasks announcement — https://claude.com/resources/articles/skills-over-mcp-tasks-and-more\nEvidence: Claude Code MCP client reference — https://code.claude.com/docs/en/mcp",
-      "date_modified": "2026-11-25T14:24:34Z",
-      "date_published": "2026-11-17T20:57:40Z",
-      "external_url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "id": "urn:rase:ai:record:RSI-CAL-014",
-      "summary": "Claude adds Skills over MCP in public beta; Tasks and Elicitation are generally available for eligible plans, with organizational rollout limits.",
-      "tags": [
-        "Autonomous agents, MCP & workflow automation"
-      ],
-      "title": "Claude announces Skills over MCP beta and Tasks/Elicitation availability",
-      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/model-context-protocol-mcp"
     }
   ],
   "language": "en",
