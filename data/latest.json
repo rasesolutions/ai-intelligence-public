@@ -46,6 +46,41 @@
     },
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-28"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
+            "url": "https://www.nature.com/articles/s41524-026-02342-0"
+          },
+          {
+            "kind": "primary",
+            "title": "LeMat-GenBench official README",
+            "url": "https://raw.githubusercontent.com/LeMaterial/lemat-genbench/main/README.md"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 28 accepted article describes the existing evaluation framework. Earlier preprint and software dates are not retimed; affected historical stability rankings remain provisional under the maintainer warning.\n\nVerified development date: 2026-11-28 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-29T01:27:08Z.\nEvidence: LeMat-GenBench: a unified evaluation framework for crystal generative models — https://www.nature.com/articles/s41524-026-02342-0\nEvidence: LeMat-GenBench official README — https://raw.githubusercontent.com/LeMaterial/lemat-genbench/main/README.md",
+      "date_published": "2026-11-29T01:27:08Z",
+      "external_url": "https://www.nature.com/articles/s41524-026-02342-0",
+      "id": "urn:rase:ai:record:RSI-REC-591fc1c9db37ddd7c336e690",
+      "summary": "The November 28 accepted article describes the existing evaluation framework. Earlier preprint and software dates are not retimed; affected historical stability rankings remain provisional under the maintainer warning.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "LeMat-GenBench receives accepted journal publication",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/lemat-genbench-crystal-generator-benchmarking-research"
+    },
+    {
+      "_rase": {
         "event_type": "public_release",
         "original_event_date": {
           "certainty": "verified",
@@ -198,6 +233,41 @@
       ],
       "title": "ProDiT study published in Nature Machine Intelligence",
       "url": "https://rasesolutions.com/ai/healthcare-biotechnology-medical-ai/prodit-multimodal-protein-design-research"
+    },
+    {
+      "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-27"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "UniCast: a universal model for multi-lead-time and modality-specific predictions",
+            "url": "https://www.nature.com/articles/s41612-026-01591-6"
+          },
+          {
+            "kind": "primary",
+            "title": "UniCast official reference implementation README",
+            "url": "https://raw.githubusercontent.com/Yumenomae/UniCast/main/README.md"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The November 27 accepted article presents the weather-prediction research. Public reference code has separate access and data limitations; no original preprint, software or operational-service launch is assigned this date.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-29T01:27:08Z.\nEvidence: UniCast: a universal model for multi-lead-time and modality-specific predictions — https://www.nature.com/articles/s41612-026-01591-6\nEvidence: UniCast official reference implementation README — https://raw.githubusercontent.com/Yumenomae/UniCast/main/README.md",
+      "date_published": "2026-11-29T01:27:08Z",
+      "external_url": "https://www.nature.com/articles/s41612-026-01591-6",
+      "id": "urn:rase:ai:record:RSI-REC-d258af42df0cfe0e8985c8e5",
+      "summary": "The November 27 accepted article presents the weather-prediction research. Public reference code has separate access and data limitations; no original preprint, software or operational-service launch is assigned this date.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "UniCast receives accepted journal publication",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/unicast-multi-lead-time-weather-prediction-research"
     },
     {
       "_rase": {
@@ -1688,71 +1758,6 @@
       ],
       "title": "Singapore and Australia set out AI cooperation priorities",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/singapore-australia-ai-cooperation-joint-statement"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Google Cloud legal change summary: November24",
-            "url": "https://cloud.google.com/legal-change-log"
-          },
-          {
-            "kind": "primary",
-            "title": "Google Cloud Service Specific Terms: General Terms17",
-            "url": "https://cloud.google.com/terms/service-terms"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Google published a new General Service Terms section governing AI agents and other tools used through Cloud access points.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: Google Cloud legal change summary: November24 — https://cloud.google.com/legal-change-log\nEvidence: Google Cloud Service Specific Terms: General Terms17 — https://cloud.google.com/terms/service-terms",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://cloud.google.com/legal-change-log",
-      "id": "urn:rase:ai:record:RSI-REC-9435dcae1cdb28f374bb5330",
-      "summary": "Google published a new General Service Terms section governing AI agents and other tools used through Cloud access points.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Google adds Access Tools provisions to its Cloud service terms",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/google-cloud-platform-access-tools-contract-update"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Empirical evidence for eight ways that AI is impacting people",
-            "url": "https://www.nature.com/articles/s41562-026-02615-0"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Researchers review evidence on cognitive, social and informational effects of AI use.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-24T14:32:04Z.\nEvidence: Empirical evidence for eight ways that AI is impacting people — https://www.nature.com/articles/s41562-026-02615-0",
-      "date_published": "2026-11-24T14:32:04Z",
-      "external_url": "https://www.nature.com/articles/s41562-026-02615-0",
-      "id": "urn:rase:ai:record:RSI-REC-e4092be7d4da6d79acbb91ff",
-      "summary": "Researchers review evidence on cognitive, social and informational effects of AI use.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Nature Human Behaviour publishes a review of evidence on AI’s human effects",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/review-of-empirical-evidence-on-ai-s-effects-on-people"
     }
   ],
   "language": "en",
