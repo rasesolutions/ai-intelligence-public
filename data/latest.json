@@ -81,6 +81,36 @@
     },
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-28"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "TransRBP accepted Nature Communications article",
+            "url": "https://www.nature.com/articles/s41467-026-79776-z"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "An accepted Nature Communications paper studies RNA-binding regulation using sequence and methylation information; clinical utility is not established.\n\nVerified development date: 2026-11-28 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-29T14:20:12Z.\nEvidence: TransRBP accepted Nature Communications article — https://www.nature.com/articles/s41467-026-79776-z",
+      "date_published": "2026-11-29T14:20:12Z",
+      "external_url": "https://www.nature.com/articles/s41467-026-79776-z",
+      "id": "urn:rase:ai:record:RSI-REC-f8d40f4f76b32e79442eabe8",
+      "summary": "An accepted Nature Communications paper studies RNA-binding regulation using sequence and methylation information; clinical utility is not established.",
+      "tags": [
+        "Healthcare, medical AI & biotechnology"
+      ],
+      "title": "TransRBP receives accepted journal publication",
+      "url": "https://rasesolutions.com/ai/healthcare-medical-ai-biotechnology/transrbp-rna-binding-research"
+    },
+    {
+      "_rase": {
         "event_type": "public_release",
         "original_event_date": {
           "certainty": "verified",
@@ -1728,36 +1758,6 @@
       ],
       "title": "OpenSearch Serverless expands to Africa Cape Town",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/amazon-opensearch-serverless-in-africa-cape-town"
-    },
-    {
-      "_rase": {
-        "event_type": "policy_milestone",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Australia-Singapore Cooperation on Artificial Intelligence",
-            "url": "https://www.pm.gov.au/media/australia-singapore-cooperation-artificial-intelligence"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The leaders’ November 24 statement commits to deeper exchanges and exploring interoperability while retaining human oversight.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: Australia-Singapore Cooperation on Artificial Intelligence — https://www.pm.gov.au/media/australia-singapore-cooperation-artificial-intelligence",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://www.pm.gov.au/media/australia-singapore-cooperation-artificial-intelligence",
-      "id": "urn:rase:ai:record:RSI-REC-63a8db6423d53f8cd0d13d14",
-      "summary": "The leaders’ November 24 statement commits to deeper exchanges and exploring interoperability while retaining human oversight.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Singapore and Australia set out AI cooperation priorities",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/singapore-australia-ai-cooperation-joint-statement"
     }
   ],
   "language": "en",
