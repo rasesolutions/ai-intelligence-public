@@ -15,6 +15,66 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-11-30"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Patchwork AGI: a safety framework",
+            "url": "https://www.nature.com/articles/s41467-026-79141-0"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "A proposed safety framework considers risks arising from coordination among multiple AI agents rather than individual models alone.\n\nVerified development date: 2026-11-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T14:12:56Z.\nEvidence: Patchwork AGI: a safety framework — https://www.nature.com/articles/s41467-026-79141-0",
+      "date_published": "2026-11-30T14:12:56Z",
+      "external_url": "https://www.nature.com/articles/s41467-026-79141-0",
+      "id": "urn:rase:ai:record:RSI-REC-c8baf58190a3e185de166df0",
+      "summary": "A proposed safety framework considers risks arising from coordination among multiple AI agents rather than individual models alone.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Perspective argues for evaluating interacting AI agents as an ecosystem",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/patchwork-agi-safety-framework"
+    },
+    {
+      "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-29"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Factors influencing college students’ behavioral intention to use generative AI tools",
+            "url": "https://www.nature.com/articles/s41598-026-82118-0"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "A survey-based study examines technology-adoption intentions among Chinese college students; it does not measure learning gains.\n\nVerified development date: 2026-11-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T14:12:56Z.\nEvidence: Factors influencing college students’ behavioral intention to use generative AI tools — https://www.nature.com/articles/s41598-026-82118-0",
+      "date_published": "2026-11-30T14:12:56Z",
+      "external_url": "https://www.nature.com/articles/s41598-026-82118-0",
+      "id": "urn:rase:ai:record:RSI-REC-4e3ea02aa65b103adaaa76fd",
+      "summary": "A survey-based study examines technology-adoption intentions among Chinese college students; it does not measure learning gains.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Student survey examines factors associated with intentions to use generative AI",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/college-genai-adoption-intention-survey"
+    },
+    {
+      "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-11-29"
         },
         "sources": [
@@ -38,6 +98,36 @@
       ],
       "title": "Study combines graph relationships and language representations to examine deceptive content",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/hybrid-gnn-llm-fake-review-and-misinformation-research"
+    },
+    {
+      "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-29"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Seven brain-tumour segmentation architectures compared under a shared training pipeline",
+            "url": "https://www.nature.com/articles/s41598-026-79321-4"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "An accepted study compares brain-tumour segmentation models under one training pipeline, exposing tradeoffs beyond model size.\n\nVerified development date: 2026-11-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T14:12:56Z.\nEvidence: Seven brain-tumour segmentation architectures compared under a shared training pipeline — https://www.nature.com/articles/s41598-026-79321-4",
+      "date_published": "2026-11-30T14:12:56Z",
+      "external_url": "https://www.nature.com/articles/s41598-026-79321-4",
+      "id": "urn:rase:ai:record:RSI-REC-ac10e1591def8731eea517b9",
+      "summary": "An accepted study compares brain-tumour segmentation models under one training pipeline, exposing tradeoffs beyond model size.",
+      "tags": [
+        "Healthcare, biotechnology & medical AI"
+      ],
+      "title": "MRI study compares accuracy with the computational cost of seven architectures",
+      "url": "https://rasesolutions.com/ai/healthcare-biotechnology-medical-ai/mri-segmentation-accuracy-and-compute-comparison"
     },
     {
       "_rase": {
@@ -1663,101 +1753,6 @@
       ],
       "title": "DeepMind announces Humanity’s First Exam benchmark",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/humanity-s-first-exam-reliability-benchmark"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "SolarFCD: A Large-Scale Dataset and Benchmark for Solar Fault Classification in Photovoltaic Systems",
-            "url": "https://www.nature.com/articles/s41597-026-08412-8"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 24 accepted version reports 3,742 unique real images, with augmentation separated from real test observations.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: SolarFCD: A Large-Scale Dataset and Benchmark for Solar Fault Classification in Photovoltaic Systems — https://www.nature.com/articles/s41597-026-08412-8",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://www.nature.com/articles/s41597-026-08412-8",
-      "id": "urn:rase:ai:record:RSI-REC-ef0884c788a577659bac1106",
-      "summary": "The November 24 accepted version reports 3,742 unique real images, with augmentation separated from real test observations.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Accepted SolarFCD descriptor documents a harmonised solar-fault benchmark",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/solarfcd-photovoltaic-fault-dataset-journal-publication"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "OpenAI model release notes: November24 healthcare API configurations",
-            "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
-          },
-          {
-            "kind": "primary",
-            "title": "Healthcare model configurations in the OpenAI API",
-            "url": "https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "OpenAI made healthcare-oriented model configurations available to API organizations, separately from a ChatGPT for Healthcare workspace.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: OpenAI model release notes: November24 healthcare API configurations — https://help.openai.com/en/articles/9624314-model-release-notes\nEvidence: Healthcare model configurations in the OpenAI API — https://help.openai.com/en/articles/20001656-healthcare-model-configurations-in-the-openai-api",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://help.openai.com/en/articles/9624314-model-release-notes",
-      "id": "urn:rase:ai:record:RSI-REC-62ce808b27da462e114cc63d",
-      "summary": "OpenAI made healthcare-oriented model configurations available to API organizations, separately from a ChatGPT for Healthcare workspace.",
-      "tags": [
-        "Healthcare, biotechnology & medical AI"
-      ],
-      "title": "OpenAI adds healthcare configurations to its Responses API",
-      "url": "https://rasesolutions.com/ai/healthcare-biotechnology-medical-ai/openai-healthcare-model-configurations-in-the-api"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "EcoVAE: a generative deep learning method for global species distribution prediction",
-            "url": "https://www.nature.com/articles/s41467-026-79791-0"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 24 publication evaluates distribution prediction for plants, butterflies and mammals.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: EcoVAE: a generative deep learning method for global species distribution prediction — https://www.nature.com/articles/s41467-026-79791-0",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://www.nature.com/articles/s41467-026-79791-0",
-      "id": "urn:rase:ai:record:RSI-REC-3bfd2ef74fa1108c23bce9ae",
-      "summary": "The November 24 publication evaluates distribution prediction for plants, butterflies and mammals.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Accepted EcoVAE paper describes generative species-distribution modelling",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/ecovae-species-distribution-journal-publication"
     }
   ],
   "language": "en",
