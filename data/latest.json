@@ -15,6 +15,36 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-01"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "LUNA Nature Methods publication",
+            "url": "https://www.nature.com/articles/s41592-026-03332-2"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "LUNA infers spatial arrangements from gene-expression data using learned tissue priors. The journal publication describes a computational research method, not a diagnostic service.\n\nVerified development date: 2026-12-01 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-01T14:14:13Z.\nEvidence: LUNA Nature Methods publication — https://www.nature.com/articles/s41592-026-03332-2",
+      "date_published": "2026-12-01T14:14:13Z",
+      "external_url": "https://www.nature.com/articles/s41592-026-03332-2",
+      "id": "urn:rase:ai:record:RSI-REC-0264fc694a22590ac967929a",
+      "summary": "LUNA infers spatial arrangements from gene-expression data using learned tissue priors. The journal publication describes a computational research method, not a diagnostic service.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Nature Methods publishes LUNA tissue-reconstruction research",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/luna-generative-tissue-reconstruction"
+    },
+    {
+      "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-11-30"
         },
         "sources": [
@@ -128,6 +158,36 @@
       ],
       "title": "Researchers apply neural-operator surrogates to fuel-cell converter design",
       "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/neural-operator-fuel-cell-converter-optimization"
+    },
+    {
+      "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-11-30"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Ai2 Olmicro release announcement",
+            "url": "https://huggingface.co/blog/allenai/olmicro"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Ai2 has released a small base-model research suite with downloadable weights and training checkpoints. It is a developer research resource rather than a safety-tuned chat app.\n\nVerified development date: 2026-11-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-01T14:14:13Z.\nEvidence: Ai2 Olmicro release announcement — https://huggingface.co/blog/allenai/olmicro",
+      "date_published": "2026-12-01T14:14:13Z",
+      "external_url": "https://huggingface.co/blog/allenai/olmicro",
+      "id": "urn:rase:ai:record:RSI-REC-8f8a445d361e92bc068ace85",
+      "summary": "Ai2 has released a small base-model research suite with downloadable weights and training checkpoints. It is a developer research resource rather than a safety-tuned chat app.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Ai2 releases Olmicro base models and intermediate training checkpoints",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/olmicro-open-base-model-suite"
     },
     {
       "_rase": {
@@ -1663,66 +1723,6 @@
       ],
       "title": "Nuro, Lucid and Uber announce driverless Bay Area testing",
       "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/uber-nuro-and-lucid-robotaxi-program"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Benchmarking lightweight YOLO detectors for plastic and beverage-carton packaging on an operational sorting line",
-            "url": "https://www.nature.com/articles/s41598-026-80591-1"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "A study compares compact YOLO models using temporally buffered and grouped frames from an operating waste-sorting conveyor.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-24T14:32:03Z.\nEvidence: Benchmarking lightweight YOLO detectors for plastic and beverage-carton packaging on an operational sorting line — https://www.nature.com/articles/s41598-026-80591-1",
-      "date_published": "2026-11-24T14:32:03Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-80591-1",
-      "id": "urn:rase:ai:record:RSI-REC-531ca58a0617b90a49105836",
-      "summary": "A study compares compact YOLO models using temporally buffered and grouped frames from an operating waste-sorting conveyor.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Recycling-line benchmark tests compact detectors against realistic conveyor clutter",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/lightweight-yolo-recycling-conveyor-benchmark"
-    },
-    {
-      "_rase": {
-        "event_type": "research_disclosure",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Familiar weaknesses, exploited faster: defending against agentic cyber attacks",
-            "url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Its November 24 post reports increased incidents since September, stressing speed and persistence rather than novel vulnerabilities.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-25T14:05:48Z.\nEvidence: Familiar weaknesses, exploited faster: defending against agentic cyber attacks — https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "date_published": "2026-11-25T14:05:48Z",
-      "external_url": "https://www.ncsc.gov.uk/blogs/familiar-weaknesses-exploited-faster-defending-against-agentic-cyber-attacks",
-      "id": "urn:rase:ai:record:RSI-REC-e118fb84f7eaf1e6c31d7eb3",
-      "summary": "Its November 24 post reports increased incidents since September, stressing speed and persistence rather than novel vulnerabilities.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "UK NCSC describes faster agentic attacks and defensive priorities",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/uk-ncsc-agentic-cyber-attack-defence-guidance"
     }
   ],
   "language": "en",
