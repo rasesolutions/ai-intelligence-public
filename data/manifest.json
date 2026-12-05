@@ -1,11 +1,11 @@
 {
-  "captured_at_utc": "2026-12-01T14:16:06Z",
-  "content_sha256": "3452dd03c8b6548ce8763c2b2abbd60d51b9201f5f0f8eb0f6547b83beb5a113",
+  "captured_at_utc": "2026-12-05T00:58:08Z",
+  "content_sha256": "95f31a65fe108e41f63ffae733ca251be7a2be5261925d2966922ebe4b0700fe",
   "date_bounds": {
     "earliest": {
       "certainty": "verified",
       "precision": "day",
-      "value": "2026-11-24"
+      "value": "2026-11-25"
     },
     "latest": {
       "certainty": "verified",
