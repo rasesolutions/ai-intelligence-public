@@ -41,6 +41,66 @@
     },
     {
       "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-01"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "AWS Assurance general-availability announcement",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "AWS Assurance is generally available for collecting cloud evidence and mapping it to compliance controls. It supports audit preparation; its findings do not constitute an audit opinion or regulatory certification.\n\nVerified development date: 2026-12-01 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-02T01:09:18Z.\nEvidence: AWS Assurance general-availability announcement — https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "date_published": "2026-12-02T01:09:18Z",
+      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+      "id": "urn:rase:ai:record:RSI-REC-d7794a188ee29c426491ab27",
+      "summary": "AWS Assurance is generally available for collecting cloud evidence and mapping it to compliance controls. It supports audit preparation; its findings do not constitute an audit opinion or regulatory certification.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "AWS launches Assurance for continuous cloud compliance evidence",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/aws-assurance-compliance-service"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-01"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Claude Managed Agents Bedrock preview announcement",
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The Bedrock preview runs stateful Claude agents with tools executing in a configured AWS environment. It offers managed execution for technical teams, with model and infrastructure charges still applying.\n\nVerified development date: 2026-12-01 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-02T01:09:18Z.\nEvidence: Claude Managed Agents Bedrock preview announcement — https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "date_published": "2026-12-02T01:09:18Z",
+      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "id": "urn:rase:ai:record:RSI-REC-ce49ee64087178fbcda40863",
+      "summary": "The Bedrock preview runs stateful Claude agents with tools executing in a configured AWS environment. It offers managed execution for technical teams, with model and infrastructure charges still applying.",
+      "tags": [
+        "Autonomous agents, MCP & workflow automation"
+      ],
+      "title": "Claude Managed Agents enters preview on Amazon Bedrock",
+      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/claude-managed-agents-for-amazon-bedrock"
+    },
+    {
+      "_rase": {
         "event_type": "research_publication",
         "original_event_date": {
           "certainty": "verified",
@@ -1662,67 +1722,6 @@
       ],
       "title": "GitHub announces a planned December 30 Copilot review-billing default change",
       "url": "https://rasesolutions.com/ai/ai-software-development-programming/github-copilot"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Migrating our Messages API to Rust",
-            "url": "https://www.anthropic.com/research/migrating-api-to-rust"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 engineering publication explains verification during an earlier migration. Only publication of the account is dated here.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T14:37:09Z.\nEvidence: Migrating our Messages API to Rust — https://www.anthropic.com/research/migrating-api-to-rust",
-      "date_published": "2026-11-27T14:37:09Z",
-      "external_url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "id": "urn:rase:ai:record:RSI-REC-8cf54c496bdb9b2daa4bc74c",
-      "summary": "The November 25 engineering publication explains verification during an earlier migration. Only publication of the account is dated here.",
-      "tags": [
-        "AI software development & programming"
-      ],
-      "title": "Anthropic publishes its Messages API Rust migration case study",
-      "url": "https://rasesolutions.com/ai/ai-software-development-programming/anthropic-messages-api-rust-migration-case-study"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-24"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Nuro, Lucid and Uber announce driverless Bay Area testing",
-            "url": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "reviewed_event_publication"
-      },
-      "content_text": "The November 24 joint announcement reports driverless Lucid Gravity road testing in four Bay Area cities. Driverless employee rides are forthcoming and a public launch is expected in Q1 2027. This is a testing announcement, not commercial availability or proof of the first-ever driverless mile.\n\nVerified development date: 2026-11-24 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-23T17:40:29Z.\nPublic content reviewed/published: 2026-11-26T01:36:30Z.\nEvidence: Nuro, Lucid and Uber announce driverless Bay Area testing — https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads",
-      "date_modified": "2026-11-26T01:36:30Z",
-      "date_published": "2026-11-23T17:40:29Z",
-      "external_url": "https://www.nuro.ai/blog/nuro-lucid-uber-begin-driverless-testing-on-public-roads",
-      "id": "urn:rase:ai:record:RSI-P-426",
-      "summary": "The November 24 joint announcement reports driverless Lucid Gravity road testing in four Bay Area cities. Driverless employee rides are forthcoming and a public launch is expected in Q1 2027. This is a testing announcement, not commercial availability or proof of the first-ever driverless mile.",
-      "tags": [
-        "Transportation, manufacturing, agriculture & energy"
-      ],
-      "title": "Nuro, Lucid and Uber announce driverless Bay Area testing",
-      "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/uber-nuro-and-lucid-robotaxi-program"
     }
   ],
   "language": "en",
