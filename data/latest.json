@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "research_disclosure",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-05"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic and OpenAI joint cryptography statement",
+            "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The companies report coordinated cryptography findings from unreleased-model testing. They state that NIST post-quantum standards are unaffected and that the findings are not an immediate public threat.\n\nVerified development date: 2026-12-05 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-06T01:09:49Z.\nEvidence: Anthropic and OpenAI joint cryptography statement — https://www.anthropic.com/news/joint-statement-cryptography",
+      "date_published": "2026-12-06T01:09:49Z",
+      "external_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "id": "urn:rase:ai:record:RSI-REC-581dff1fd414d4e5c46056fb",
+      "summary": "The companies report coordinated cryptography findings from unreleased-model testing. They state that NIST post-quantum standards are unaffected and that the findings are not an immediate public threat.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Anthropic and OpenAI disclose cryptography findings and accelerate migration plans",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/anthropic-and-openai-cryptography-security-disclosure"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1686,41 +1716,6 @@
       ],
       "title": "AWS opens Transcribe Turbo voice-agent preview in Ohio",
       "url": "https://rasesolutions.com/ai/generative-video-audio-images-design-creative-tools/amazon-transcribe-turbo-voice-agent-preview"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Angelini Technologies acquires a stake in Oversonic Robotics",
-            "url": "https://www.mytwincommunication.com/it/media-center/press-release-or-angelini-technologies-acquires-a-stake-in-oversonic-robotics"
-          },
-          {
-            "kind": "primary",
-            "title": "Oversonic Robotics industrial cognitive robotics",
-            "url": "https://www.oversonicrobotics.com/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "Oversonic's appointed media office announces a new shareholder and board appointments, with industrial and international growth as objectives. Financial terms and delivery milestones are undisclosed.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T14:28:30Z.\nEvidence: Angelini Technologies acquires a stake in Oversonic Robotics — https://www.mytwincommunication.com/it/media-center/press-release-or-angelini-technologies-acquires-a-stake-in-oversonic-robotics\nEvidence: Oversonic Robotics industrial cognitive robotics — https://www.oversonicrobotics.com/",
-      "date_published": "2026-11-26T14:28:30Z",
-      "external_url": "https://www.mytwincommunication.com/it/media-center/press-release-or-angelini-technologies-acquires-a-stake-in-oversonic-robotics",
-      "id": "urn:rase:ai:record:RSI-REC-fc2573121d0e2d8805c2f20a",
-      "summary": "Oversonic's appointed media office announces a new shareholder and board appointments, with industrial and international growth as objectives. Financial terms and delivery milestones are undisclosed.",
-      "tags": [
-        "Robotics, humanoids, household robots & physical AI"
-      ],
-      "title": "Oversonic announces Angelini Technologies investment and board appointments",
-      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/angelini-technologies-investment-in-oversonic-robotics"
     }
   ],
   "language": "en",
