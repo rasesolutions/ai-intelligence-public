@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-07"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic social-science randomized trial: results and original publication date",
+            "url": "https://www.anthropic.com/research/social-science-rct"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "A randomized study of quantitative social scientists reports14%more empirical projects started after access to Claude Code, but no detected increase in papers completed after six months.\n\nVerified development date: 2026-12-07 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-08T14:05:09Z.\nEvidence: Anthropic social-science randomized trial: results and original publication date — https://www.anthropic.com/research/social-science-rct",
+      "date_published": "2026-12-08T14:05:09Z",
+      "external_url": "https://www.anthropic.com/research/social-science-rct",
+      "id": "urn:rase:ai:record:RSI-REC-312e0a9c007282bd3eb5d395",
+      "summary": "A randomized study of quantitative social scientists reports14%more empirical projects started after access to Claude Code, but no detected increase in papers completed after six months.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Coding-agent trial finds more project starts without more completed papers",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/coding-agents-in-the-social-sciences-randomized-trial"
+    },
+    {
+      "_rase": {
         "event_type": "research_disclosure",
         "original_event_date": {
           "certainty": "verified",
@@ -1676,46 +1706,6 @@
       ],
       "title": "AWS adds PagerDuty incident integration to CloudWatch Omni",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/amazon-cloudwatch-omni-pagerduty-integration"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Amazon Transcribe Turbo public preview announcement",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/"
-          },
-          {
-            "kind": "primary",
-            "title": "Getting started with Amazon Transcribe Turbo and voice-agent features",
-            "url": "https://builder.aws.com/content/3MbnTQKvOMxTZQbm34D6XV7hv8q/getting-started-with-amazon-transcribe-turbo-and-voice-agent-features"
-          },
-          {
-            "kind": "primary",
-            "title": "AWS Transcribe voice-agent JavaScript samples",
-            "url": "https://github.com/aws-samples/amazon-ai-samples/tree/main/speech-to-text/turbo/features/javascript"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 preview adds turn-taking and runtime speech hints; English batch GA is a separate existing availability scope.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T01:36:30Z.\nEvidence: Amazon Transcribe Turbo public preview announcement — https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/\nEvidence: Getting started with Amazon Transcribe Turbo and voice-agent features — https://builder.aws.com/content/3MbnTQKvOMxTZQbm34D6XV7hv8q/getting-started-with-amazon-transcribe-turbo-and-voice-agent-features\nEvidence: AWS Transcribe voice-agent JavaScript samples — https://github.com/aws-samples/amazon-ai-samples/tree/main/speech-to-text/turbo/features/javascript",
-      "date_published": "2026-11-26T01:36:30Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/transcribe-turbo-preview/",
-      "id": "urn:rase:ai:record:RSI-REC-25665631f669d133fcd35b6b",
-      "summary": "The November 25 preview adds turn-taking and runtime speech hints; English batch GA is a separate existing availability scope.",
-      "tags": [
-        "Generative video, audio, images, design & creative tools"
-      ],
-      "title": "AWS opens Transcribe Turbo voice-agent preview in Ohio",
-      "url": "https://rasesolutions.com/ai/generative-video-audio-images-design-creative-tools/amazon-transcribe-turbo-voice-agent-preview"
     }
   ],
   "language": "en",
