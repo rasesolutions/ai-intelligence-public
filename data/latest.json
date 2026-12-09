@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-09"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Security Minister launches National Cyber Action Plan: delivered speech",
+            "url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The UK published a cyber action plan combining AI-enabled defence, vulnerability coordination and proposed legal changes. Its first-phase Cyber Shield commitment is60millionGBP; implementation remains distinct from the announcement.\n\nVerified development date: 2026-12-09 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-09T14:03:02Z.\nEvidence: Security Minister launches National Cyber Action Plan: delivered speech — https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
+      "date_published": "2026-12-09T14:03:02Z",
+      "external_url": "https://www.gov.uk/government/speeches/security-minister-launches-national-cyber-action-plan",
+      "id": "urn:rase:ai:record:RSI-REC-3a49724de1954086f9bf8f5b",
+      "summary": "The UK published a cyber action plan combining AI-enabled defence, vulnerability coordination and proposed legal changes. Its first-phase Cyber Shield commitment is60millionGBP; implementation remains distinct from the announcement.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "UK cyber plan commits to agentic defence and national vulnerability coordination",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/uk-national-cyber-action-plan-2026"
+    },
+    {
+      "_rase": {
         "event_type": "research_publication",
         "original_event_date": {
           "certainty": "verified",
@@ -1671,41 +1701,6 @@
       ],
       "title": "Nature Climate Change publishes an AI mitigation-scenario research agenda",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/ai-research-agenda-for-climate-mitigation-scenarios"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Amazon CloudWatch Omni PagerDuty integration announcement",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/"
-          },
-          {
-            "kind": "primary",
-            "title": "Connect PagerDuty to CloudWatch Omni",
-            "url": "https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-connect-pagerduty.html"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 update connects Omni alerts to PagerDuty services and escalation policies, subject to setup and access grants.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T01:36:30Z.\nEvidence: Amazon CloudWatch Omni PagerDuty integration announcement — https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/\nEvidence: Connect PagerDuty to CloudWatch Omni — https://docs.aws.amazon.com/AmazonCloudWatch/latest/monitoring/omni-connect-pagerduty.html",
-      "date_published": "2026-11-26T01:36:30Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-omni-pagerduty/",
-      "id": "urn:rase:ai:record:RSI-REC-7abae3cd48ebaa8dbaf6a016",
-      "summary": "The November 25 update connects Omni alerts to PagerDuty services and escalation policies, subject to setup and access grants.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "AWS adds PagerDuty incident integration to CloudWatch Omni",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/amazon-cloudwatch-omni-pagerduty-integration"
     }
   ],
   "language": "en",
