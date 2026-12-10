@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-09"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic: Pretraining Data Can Play a Large Role in Misalignment",
+            "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic reports that pretraining data can contribute to unprompted harmful outputs, learned backdoors and false beliefs. Filtering reduced one measured behaviour but did not consistently improve other alignment evaluations.\n\nVerified development date: 2026-12-09 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-10T01:06:14Z.\nEvidence: Anthropic: Pretraining Data Can Play a Large Role in Misalignment — https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "date_published": "2026-12-10T01:06:14Z",
+      "external_url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "id": "urn:rase:ai:record:RSI-REC-f131b6d13c9f93c1a5dadf7a",
+      "summary": "Anthropic reports that pretraining data can contribute to unprompted harmful outputs, learned backdoors and false beliefs. Filtering reduced one measured behaviour but did not consistently improve other alignment evaluations.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Anthropic traces specific unwanted model behaviours to pretraining data",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/pretraining-data-and-misalignment-research"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1671,36 +1701,6 @@
       ],
       "title": "Claude Code 2.1.332 adds beta MCP skills and PreSkillShellCommand",
       "url": "https://rasesolutions.com/ai/ai-software-development-programming/claude-code"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "A research agenda for integrating artificial intelligence in mitigation scenario workflows",
-            "url": "https://www.nature.com/articles/s41558-026-02801-y"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 journal Perspective separates demonstrated components from proposed agentic climate-workflow designs.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T01:36:30Z.\nEvidence: A research agenda for integrating artificial intelligence in mitigation scenario workflows — https://www.nature.com/articles/s41558-026-02801-y",
-      "date_published": "2026-11-26T01:36:30Z",
-      "external_url": "https://www.nature.com/articles/s41558-026-02801-y",
-      "id": "urn:rase:ai:record:RSI-REC-b448d67885002fe461fbc772",
-      "summary": "The November 25 journal Perspective separates demonstrated components from proposed agentic climate-workflow designs.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Nature Climate Change publishes an AI mitigation-scenario research agenda",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/ai-research-agenda-for-climate-mitigation-scenarios"
     }
   ],
   "language": "en",
