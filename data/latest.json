@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-10"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Black Forest Labs: acquisition of mimic robotics",
+            "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Black Forest Labs announced its acquisition of Zurich-based mimic robotics and a dedicated robotics division. The company describes plans to combine robot-learning models, hardware and manufacturing deployments.\n\nVerified development date: 2026-12-10 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-11T01:19:15Z.\nEvidence: Black Forest Labs: acquisition of mimic robotics — https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "date_published": "2026-12-11T01:19:15Z",
+      "external_url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+      "id": "urn:rase:ai:record:RSI-REC-930f82c0e9a74e95754f3a17",
+      "summary": "Black Forest Labs announced its acquisition of Zurich-based mimic robotics and a dedicated robotics division. The company describes plans to combine robot-learning models, hardware and manufacturing deployments.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Black Forest Labs acquires mimic robotics and forms a robotics division",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/black-forest-labs-robotics-and-mimic-acquisition"
+    },
+    {
+      "_rase": {
         "event_type": "research_publication",
         "original_event_date": {
           "certainty": "verified",
@@ -1665,42 +1695,6 @@
       ],
       "title": "XPENG announces a 2027 release target for YOYO-01",
       "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/xpeng-yoyo-01-planned-robotaxi"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Claude Code v2.1.332 official release notes",
-            "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332"
-          },
-          {
-            "kind": "primary",
-            "title": "Claude Code v2.1.332 release metadata",
-            "url": "https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.332"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "reviewed_event_publication"
-      },
-      "content_text": "Anthropic publishes version 2.1.332 with beta MCP-hosted skills, a hook that can reject inline skill shell commands, and a login-status fix.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-17T20:57:40Z.\nPublic content reviewed/published: 2026-11-26T14:28:30Z.\nEvidence: Claude Code v2.1.332 official release notes — https://github.com/anthropics/claude-code/releases/tag/v2.1.332\nEvidence: Claude Code v2.1.332 release metadata — https://api.github.com/repos/anthropics/claude-code/releases/tags/v2.1.332",
-      "date_modified": "2026-11-26T14:28:30Z",
-      "date_published": "2026-11-17T20:57:40Z",
-      "external_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.332",
-      "id": "urn:rase:ai:record:RSI-CAL-023",
-      "summary": "Anthropic publishes version 2.1.332 with beta MCP-hosted skills, a hook that can reject inline skill shell commands, and a login-status fix.",
-      "tags": [
-        "AI software development & programming"
-      ],
-      "title": "Claude Code 2.1.332 adds beta MCP skills and PreSkillShellCommand",
-      "url": "https://rasesolutions.com/ai/ai-software-development-programming/claude-code"
     }
   ],
   "language": "en",
