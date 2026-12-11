@@ -41,6 +41,36 @@
     },
     {
       "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-10"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Google: Gemini Transcribe 1 and Gemini Transcribe Live 1 launch",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Google introduced Gemini Transcribe Live 1 for streaming speech and Gemini Transcribe 1 for recorded audio. The models have distinct duration, speaker and language limits, with hosted developer and enterprise access documented.\n\nVerified development date: 2026-12-10 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-11T14:27:11Z.\nEvidence: Google: Gemini Transcribe 1 and Gemini Transcribe Live 1 launch — https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "date_published": "2026-12-11T14:27:11Z",
+      "external_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "id": "urn:rase:ai:record:RSI-REC-a0530f04eef33f4390e6977d",
+      "summary": "Google introduced Gemini Transcribe Live 1 for streaming speech and Gemini Transcribe 1 for recorded audio. The models have distinct duration, speaker and language limits, with hosted developer and enterprise access documented.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Google launches Gemini Transcribe models for streaming and recorded audio",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/gemini-transcribe-1-and-live-1"
+    },
+    {
+      "_rase": {
         "event_type": "research_publication",
         "original_event_date": {
           "certainty": "verified",
@@ -1665,36 +1695,6 @@
       ],
       "title": "Microsoft publishes an ARTEX defender analysis",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/microsoft-artex-defender-analysis"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "XPENG presents IRON’s physical-AI architecture at AI Day",
-            "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 issuer statement names a planned purpose-built Robotaxi. The existing Guangzhou employee pilot and future model release remain separate from unrestricted commercial ride availability.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T01:18:15Z.\nEvidence: XPENG presents IRON’s physical-AI architecture at AI Day — https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
-      "date_published": "2026-11-27T01:18:15Z",
-      "external_url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
-      "id": "urn:rase:ai:record:RSI-REC-d7408f7469792670b2e74229",
-      "summary": "The November 25 issuer statement names a planned purpose-built Robotaxi. The existing Guangzhou employee pilot and future model release remain separate from unrestricted commercial ride availability.",
-      "tags": [
-        "Transportation, manufacturing, agriculture & energy"
-      ],
-      "title": "XPENG announces a 2027 release target for YOYO-01",
-      "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/xpeng-yoyo-01-planned-robotaxi"
     }
   ],
   "language": "en",
