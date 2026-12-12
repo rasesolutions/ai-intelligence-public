@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-11"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI GPT-6.3 Astra System Card",
+            "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI introduced GPT-6.3 Astra for complex coding, design and professional work, with direct audio analysis and video understanding. Persistent mode extends work on a task, while product rollout, tool access and API charges depend on the client and configuration.\n\nVerified development date: 2026-12-11 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-12T14:09:34Z.\nEvidence: OpenAI GPT-6.3 Astra System Card — https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "date_published": "2026-12-12T14:09:34Z",
+      "external_url": "https://deploymentsafety.openai.com/gpt-6-3-astra",
+      "id": "urn:rase:ai:record:RSI-REC-5850849a72638a505aecc03b",
+      "summary": "OpenAI introduced GPT-6.3 Astra for complex coding, design and professional work, with direct audio analysis and video understanding. Persistent mode extends work on a task, while product rollout, tool access and API charges depend on the client and configuration.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "OpenAI releases GPT-6.3 Astra with audio analysis and persistent reasoning",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/gpt-6-3-astra"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1660,41 +1690,6 @@
       ],
       "title": "XPENG presents IRON's physical-AI architecture at AI Day",
       "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/xpeng-iron-next-gen-humanoid"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "AWS Lambda durable MicroVM orchestration preview",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/"
-          },
-          {
-            "kind": "primary",
-            "title": "AWS Durable Execution SDK Extensions README",
-            "url": "https://raw.githubusercontent.com/aws/aws-durable-execution-sdk-js/main/packages/aws-durable-execution-sdk-js-extensions/README.md"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 extension previews managed jobs and sessions in Lambda MicroVMs through the durable-execution SDK.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T01:36:30Z.\nEvidence: AWS Lambda durable MicroVM orchestration preview — https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/\nEvidence: AWS Durable Execution SDK Extensions README — https://raw.githubusercontent.com/aws/aws-durable-execution-sdk-js/main/packages/aws-durable-execution-sdk-js-extensions/README.md",
-      "date_published": "2026-11-26T01:36:30Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-durable-microvm/",
-      "id": "urn:rase:ai:record:RSI-REC-adafed419f5ed7bb9c962089",
-      "summary": "The November 25 extension previews managed jobs and sessions in Lambda MicroVMs through the durable-execution SDK.",
-      "tags": [
-        "Autonomous agents, MCP & workflow automation"
-      ],
-      "title": "AWS releases a developer preview for durable MicroVM orchestration",
-      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/aws-lambda-durable-microvm-orchestration-preview"
     }
   ],
   "language": "en",
