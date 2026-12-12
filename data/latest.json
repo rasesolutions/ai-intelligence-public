@@ -20,6 +20,36 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "UK Government: AISI publishes first AI safety best-practice drafts",
+            "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "The UK AI Security Institute published three draft practices covering internal monitoring, AI research automation transparency and documentation of high-stakes risks. They are voluntary discussion documents, not binding rules or a certification of safety.\n\nVerified development date: 2026-12-10 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-12T01:04:37Z.\nEvidence: UK Government: AISI publishes first AI safety best-practice drafts — https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "date_published": "2026-12-12T01:04:37Z",
+      "external_url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+      "id": "urn:rase:ai:record:RSI-REC-e863dd6b638946910f65d0ea",
+      "summary": "The UK AI Security Institute published three draft practices covering internal monitoring, AI research automation transparency and documentation of high-stakes risks. They are voluntary discussion documents, not binding rules or a certification of safety.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "AISI publishes first voluntary technical practices for frontier AI development",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/aisi-frontier-ai-technical-best-practices"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-10"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "Black Forest Labs: acquisition of mimic robotics",
             "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
           }
@@ -1665,36 +1695,6 @@
       ],
       "title": "AWS releases a developer preview for durable MicroVM orchestration",
       "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/aws-lambda-durable-microvm-orchestration-preview"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "What defenders need to know about ARTEX — Microsoft Threat Intelligence",
-            "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 publication consolidates framework analysis and defensive guidance for existing agent-assisted threat activity.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T01:18:15Z.\nEvidence: What defenders need to know about ARTEX — Microsoft Threat Intelligence — https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "date_published": "2026-11-27T01:18:15Z",
-      "external_url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "id": "urn:rase:ai:record:RSI-REC-b5e35d42a5fba5db1984f08f",
-      "summary": "The November 25 publication consolidates framework analysis and defensive guidance for existing agent-assisted threat activity.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Microsoft publishes an ARTEX defender analysis",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/microsoft-artex-defender-analysis"
     }
   ],
   "language": "en",
