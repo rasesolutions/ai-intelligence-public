@@ -20,6 +20,36 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "Inkling 2 Mini Base model card",
+            "url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Thinking Machines Lab released the pretrained checkpoint behind Inkling 2 Mini as open weights and through Tinker. It supports text and image inputs with text output, but is a research starting point rather than a ready-to-use assistant.\n\nVerified development date: 2026-12-11 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-13T01:06:14Z.\nEvidence: Inkling 2 Mini Base model card — https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+      "date_published": "2026-12-13T01:06:14Z",
+      "external_url": "https://thinkingmachines.ai/model-card/inkling-2-mini-base/",
+      "id": "urn:rase:ai:record:RSI-REC-0d2dfab7a9a5a6e52cd652f9",
+      "summary": "Thinking Machines Lab released the pretrained checkpoint behind Inkling 2 Mini as open weights and through Tinker. It supports text and image inputs with text output, but is a research starting point rather than a ready-to-use assistant.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Thinking Machines releases Inkling 2 Mini Base for post-training research",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/inkling-2-mini-base"
+    },
+    {
+      "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-11"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "OpenAI GPT-6.3 Astra System Card",
             "url": "https://deploymentsafety.openai.com/gpt-6-3-astra"
           }
@@ -1659,37 +1689,6 @@
       ],
       "title": "Cloudflare introduces Search for Agents beta",
       "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/cloudflare-search-for-agents"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "XPENG presents IRON’s physical-AI architecture at AI Day",
-            "url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "reviewed_event_publication"
-      },
-      "content_text": "XPENG presented the current IRON humanoid and Turing physical-AI architecture on November 25. The company described integrated task planning, sensing and body control. Store-assistant training in Q1 2027 and public release in Q2 2027 remain planned; no present customer availability is established.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-17T20:57:42Z.\nPublic content reviewed/published: 2026-11-26T01:36:30Z.\nEvidence: XPENG presents IRON’s physical-AI architecture at AI Day — https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
-      "date_modified": "2026-11-26T01:36:30Z",
-      "date_published": "2026-11-17T20:57:42Z",
-      "external_url": "https://www.xpeng.com/news/01a212b0d830a1e838d68a02a2110174",
-      "id": "urn:rase:ai:record:RSI-P-262",
-      "summary": "XPENG presented the current IRON humanoid and Turing physical-AI architecture on November 25. The company described integrated task planning, sensing and body control. Store-assistant training in Q1 2027 and public release in Q2 2027 remain planned; no present customer availability is established.",
-      "tags": [
-        "Robotics, humanoids, household robots & physical AI"
-      ],
-      "title": "XPENG presents IRON's physical-AI architecture at AI Day",
-      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/xpeng-iron-next-gen-humanoid"
     }
   ],
   "language": "en",
