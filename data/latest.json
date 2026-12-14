@@ -15,6 +15,36 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-12"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Aleph Alpha model documentation",
+            "url": "https://aleph-alpha.com/model-documentation/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Aleph Alpha released Bienenelfe-Mini, a small English-German mixture-of-experts research model, with checkpoints across training stages. The open weights support experiments on model training and reasoning, while the provider explicitly excludes production deployment from its intended use.\n\nVerified development date: 2026-12-12 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-14T01:09:42Z.\nEvidence: Aleph Alpha model documentation — https://aleph-alpha.com/model-documentation/",
+      "date_published": "2026-12-14T01:09:42Z",
+      "external_url": "https://aleph-alpha.com/model-documentation/",
+      "id": "urn:rase:ai:record:RSI-REC-78e0c74a0c55d84f4721f4e5",
+      "summary": "Aleph Alpha released Bienenelfe-Mini, a small English-German mixture-of-experts research model, with checkpoints across training stages. The open weights support experiments on model training and reasoning, while the provider explicitly excludes production deployment from its intended use.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Aleph Alpha releases Bienenelfe-Mini checkpoints for bilingual model research",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/bienenelfe-mini"
+    },
+    {
+      "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-12-11"
         },
         "sources": [
@@ -1649,46 +1679,6 @@
       ],
       "title": "Google documents staged Gemini for Home and onn camera updates",
       "url": "https://rasesolutions.com/ai/consumer-electronics-wearables-smart-homes/gemini-for-home"
-    },
-    {
-      "_rase": {
-        "event_type": "preview_opened",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Introducing Search for Agents",
-            "url": "https://blog.cloudflare.com/search-for-agents/"
-          },
-          {
-            "kind": "primary",
-            "title": "Introducing Search for Agents — Cloudflare changelog",
-            "url": "https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/"
-          },
-          {
-            "kind": "primary",
-            "title": "Search for Agents — Cloudflare AI Search documentation",
-            "url": "https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 25 announcement opens a domain-level search beta that returns indexed content in Markdown, rather than generated answers.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T14:28:30Z.\nEvidence: Introducing Search for Agents — https://blog.cloudflare.com/search-for-agents/\nEvidence: Introducing Search for Agents — Cloudflare changelog — https://developers.cloudflare.com/changelog/post/2026-11-25-search-for-agents/\nEvidence: Search for Agents — Cloudflare AI Search documentation — https://developers.cloudflare.com/ai-search/how-to/search-for-agents/",
-      "date_published": "2026-11-26T14:28:30Z",
-      "external_url": "https://blog.cloudflare.com/search-for-agents/",
-      "id": "urn:rase:ai:record:RSI-REC-96ed38796f18f1972da9783c",
-      "summary": "The November 25 announcement opens a domain-level search beta that returns indexed content in Markdown, rather than generated answers.",
-      "tags": [
-        "Autonomous agents, MCP & workflow automation"
-      ],
-      "title": "Cloudflare introduces Search for Agents beta",
-      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/cloudflare-search-for-agents"
     }
   ],
   "language": "en",
