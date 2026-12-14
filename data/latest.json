@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "significant_update",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-14"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "DeepSeek’s official API release history",
+            "url": "https://api-docs.deepseek.com/updates/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "DeepSeek updated its Flash model to V4.1-Flash-1214 across its web, app and API services. The release targets longer agent workflows and parallel tool use, while downloadable weights and protocol tooling provide a separate developer deployment path.\n\nVerified development date: 2026-12-14 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-14T14:08:14Z.\nEvidence: DeepSeek’s official API release history — https://api-docs.deepseek.com/updates/",
+      "date_published": "2026-12-14T14:08:14Z",
+      "external_url": "https://api-docs.deepseek.com/updates/",
+      "id": "urn:rase:ai:record:RSI-REC-1225ac2d54f821b3682b18af",
+      "summary": "DeepSeek updated its Flash model to V4.1-Flash-1214 across its web, app and API services. The release targets longer agent workflows and parallel tool use, while downloadable weights and protocol tooling provide a separate developer deployment path.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "DeepSeek updates Flash with the1214checkpoint for longer agent tasks",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/deepseek-v4-1-flash-1214"
+    },
+    {
+      "_rase": {
         "event_type": "public_release",
         "original_event_date": {
           "certainty": "verified",
@@ -1648,37 +1678,6 @@
       ],
       "title": "Bank of England publishes its frontier-AI risk and resilience-testing update",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/bank-of-england-frontier-ai-resilience-report-and-testing-plans"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-25"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "What's new in Google Home — November 25, 2026",
-            "url": "https://support.google.com/googlehome/answer/15962877"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "reviewed_event_publication"
-      },
-      "content_text": "November 25 release notes describe Gemini for Home early-access refinements and Familiar Face alerts on two onn outdoor cameras with a Premium subscription. Universal activation dates are unconfirmed; recognition remains location-dependent.\n\nVerified development date: 2026-11-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-17T20:57:42Z.\nPublic content reviewed/published: 2026-11-26T14:28:30Z.\nEvidence: What's new in Google Home — November 25, 2026 — https://support.google.com/googlehome/answer/15962877",
-      "date_modified": "2026-11-26T14:28:30Z",
-      "date_published": "2026-11-17T20:57:42Z",
-      "external_url": "https://support.google.com/googlehome/answer/15962877",
-      "id": "urn:rase:ai:record:RSI-P-270",
-      "summary": "November 25 release notes describe Gemini for Home early-access refinements and Familiar Face alerts on two onn outdoor cameras with a Premium subscription. Universal activation dates are unconfirmed; recognition remains location-dependent.",
-      "tags": [
-        "Consumer electronics, wearables & smart homes"
-      ],
-      "title": "Google documents staged Gemini for Home and onn camera updates",
-      "url": "https://rasesolutions.com/ai/consumer-electronics-wearables-smart-homes/gemini-for-home"
     }
   ],
   "language": "en",
