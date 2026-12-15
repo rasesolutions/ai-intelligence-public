@@ -11,6 +11,66 @@
   "items": [
     {
       "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-14"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI introduces Skydive, December14,2026",
+            "url": "https://openai.com/index/meet-skydive/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI introduced Skydive in the ChatGPT Mac app for eligible paid users. It can operate desktop apps from typed or spoken requests, with users watching and steering its actions during a gradual rollout.\n\nVerified development date: 2026-12-14 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-15T01:10:59Z.\nEvidence: OpenAI introduces Skydive, December14,2026 — https://openai.com/index/meet-skydive/",
+      "date_published": "2026-12-15T01:10:59Z",
+      "external_url": "https://openai.com/index/meet-skydive/",
+      "id": "urn:rase:ai:record:RSI-REC-c16cfb82452c773c4d86088a",
+      "summary": "OpenAI introduced Skydive in the ChatGPT Mac app for eligible paid users. It can operate desktop apps from typed or spoken requests, with users watching and steering its actions during a gradual rollout.",
+      "tags": [
+        "Autonomous agents, MCP & workflow automation"
+      ],
+      "title": "OpenAI begins a limited Mac rollout of Skydive computer interaction",
+      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/openai-skydive"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-14"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "LG Electronics: UL 3115certification announcement for robot AI software",
+            "url": "https://m.lg.co.kr/media/release/30891"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "LG Electronics announced that its vision-language-action software and associated development and operating processes received UL 3115certification. The announced scope concerns industrial-robot AI software and excludes robot hardware; it does not establish a new robot sale or general safety guarantee.\n\nVerified development date: 2026-12-14 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-15T01:01:18Z.\nEvidence: LG Electronics: UL 3115certification announcement for robot AI software — https://m.lg.co.kr/media/release/30891",
+      "date_published": "2026-12-15T01:01:18Z",
+      "external_url": "https://m.lg.co.kr/media/release/30891",
+      "id": "urn:rase:ai:record:RSI-REC-c38df2146e69f6a570556ecb",
+      "summary": "LG Electronics announced that its vision-language-action software and associated development and operating processes received UL 3115certification. The announced scope concerns industrial-robot AI software and excludes robot hardware; it does not establish a new robot sale or general safety guarantee.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "LG reports UL 3115certification for industrial robot AI software",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/lg-industrial-robot-vla-software-certification"
+    },
+    {
+      "_rase": {
         "event_type": "significant_update",
         "original_event_date": {
           "certainty": "verified",
@@ -1608,76 +1668,6 @@
       ],
       "title": "Google documents the Managed Airflow agentic upgrade check",
       "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/managed-airflow-agentic-upgrade-check"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "AngelSpec official release notes and DFly2 overview",
-            "url": "https://github.com/Tencent/AngelSpec"
-          },
-          {
-            "kind": "primary",
-            "title": "Hy4-flash-DFly2-B6 official model card",
-            "url": "https://huggingface.co/AngelSlim/Hy4-flash-DFly2-B6"
-          },
-          {
-            "kind": "primary",
-            "title": "DFly2 technical report, full text",
-            "url": "https://arxiv.org/html/2611.34776v1"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 maker release note covers weights, training code and a report, while earlier training support and the November 25 preprint remain distinct.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T14:37:09Z.\nEvidence: AngelSpec official release notes and DFly2 overview — https://github.com/Tencent/AngelSpec\nEvidence: Hy4-flash-DFly2-B6 official model card — https://huggingface.co/AngelSlim/Hy4-flash-DFly2-B6\nEvidence: DFly2 technical report, full text — https://arxiv.org/html/2611.34776v1",
-      "date_published": "2026-11-27T14:37:09Z",
-      "external_url": "https://github.com/Tencent/AngelSpec",
-      "id": "urn:rase:ai:record:RSI-REC-3e01c41f9f1fcb6cc9a17896",
-      "summary": "The November 26 maker release note covers weights, training code and a report, while earlier training support and the November 25 preprint remain distinct.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "Tencent announces the complete DFly2 package and three MoE drafts",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/dfly2-speculative-decoding-release-package"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Financial Stability Report — November 2026",
-            "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 Financial Stability Report describes adaptations to cyber testing and planned 2026/2027 exercises. It does not establish that future tests have occurred or that a new AI-specific legal regime has been enacted.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T01:18:15Z.\nEvidence: Financial Stability Report — November 2026 — https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "date_published": "2026-11-27T01:18:15Z",
-      "external_url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "id": "urn:rase:ai:record:RSI-REC-587b107f013afdbe51bb08b0",
-      "summary": "The November 26 Financial Stability Report describes adaptations to cyber testing and planned 2026/2027 exercises. It does not establish that future tests have occurred or that a new AI-specific legal regime has been enacted.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Bank of England publishes its frontier-AI risk and resilience-testing update",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/bank-of-england-frontier-ai-resilience-report-and-testing-plans"
     }
   ],
   "language": "en",
