@@ -11,6 +11,96 @@
   "items": [
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-15"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Datasection and Checkmate exclusive sovereign AI infrastructure partnership",
+            "url": "https://www.datasection.co.jp/en-financial-report/en-ir-20261215001.pdf"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Datasection announced an exclusive partnership with Checkmate to develop AI infrastructure in Japan. The plan considers a former paper-mill site and associated power rights, with approximately100 MWof incoming capacity proposed for an initial phase and operations targeted in 2027.\n\nVerified development date: 2026-12-15 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-15T14:09:07Z.\nEvidence: Datasection and Checkmate exclusive sovereign AI infrastructure partnership — https://www.datasection.co.jp/en-financial-report/en-ir-20261215001.pdf",
+      "date_published": "2026-12-15T14:09:07Z",
+      "external_url": "https://www.datasection.co.jp/en-financial-report/en-ir-20261215001.pdf",
+      "id": "urn:rase:ai:record:RSI-REC-c63a4f2735219e9706a75379",
+      "summary": "Datasection announced an exclusive partnership with Checkmate to develop AI infrastructure in Japan. The plan considers a former paper-mill site and associated power rights, with approximately100 MWof incoming capacity proposed for an initial phase and operations targeted in 2027.",
+      "tags": [
+        "AI infrastructure, hardware & open-source"
+      ],
+      "title": "Datasection and Checkmate propose sovereign AI infrastructure in Ehime",
+      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/datasectiona-checkmate-ehime-sovereign-ai-infrastructure-plan"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-15"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Agility announces planned Digit 5 CES 2027 demonstration",
+            "url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Agility announced a January CES demonstration of its fifth-generation Digit robot. The company describes a prototype and targets early access in the first half of2027, with general availability by year-end; these remain forward-looking plans.\n\nVerified development date: 2026-12-15 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-15T14:09:07Z.\nEvidence: Agility announces planned Digit 5 CES 2027 demonstration — https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+      "date_published": "2026-12-15T14:09:07Z",
+      "external_url": "https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027",
+      "id": "urn:rase:ai:record:RSI-REC-588618ec6c94fd7ba4caf113",
+      "summary": "Agility announced a January CES demonstration of its fifth-generation Digit robot. The company describes a prototype and targets early access in the first half of2027, with general availability by year-end; these remain forward-looking plans.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Agility schedules a Digit 5 prototype demonstration for CES 2027",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/agility-digit-5"
+    },
+    {
+      "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-15"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic Institute: Evidence from scaling agents at Anthropic",
+            "url": "https://www.anthropic.com/institute/scaling-agents"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic published internal agent-use observations and controlled team-size experiments. Larger teams often reached a given task score sooner, with gains depending on parallel work, coordination and physical bottlenecks.\n\nVerified development date: 2026-12-15 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-15T14:09:07Z.\nEvidence: Anthropic Institute: Evidence from scaling agents at Anthropic — https://www.anthropic.com/institute/scaling-agents",
+      "date_published": "2026-12-15T14:09:07Z",
+      "external_url": "https://www.anthropic.com/institute/scaling-agents",
+      "id": "urn:rase:ai:record:RSI-REC-6a4338435616484c7f33d3b1",
+      "summary": "Anthropic published internal agent-use observations and controlled team-size experiments. Larger teams often reached a given task score sooner, with gains depending on parallel work, coordination and physical bottlenecks.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Anthropic studies when larger agent teams shorten research tasks",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/anthropic-agent-team-scaling-study"
+    },
+    {
+      "_rase": {
         "event_type": "public_release",
         "original_event_date": {
           "certainty": "verified",
@@ -1548,126 +1638,6 @@
       ],
       "title": "ggml-org introduces llama.cpp AMD benchmark dashboard",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/llama-cpp-amd-benchmark-dashboard"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Government of Canada boosts AI innovation from Canadian SMEs with an expanded AI Compute Access Fund",
-            "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html"
-          },
-          {
-            "kind": "primary",
-            "title": "Expanded Fund opens new call and announces funding for 45 Canadian companies",
-            "url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-announces-support-for-45-canadian-companies-through-the-ai-compute-access-fund.html"
-          },
-          {
-            "kind": "primary",
-            "title": "Program Guide: AI Compute Access Fund",
-            "url": "https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund/program-guide-ai-compute-access-fund"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 government release announces a new programme phase and funding recipients. The current call targets health and life sciences; assessment and contribution agreements remain necessary.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T01:18:15Z.\nEvidence: Government of Canada boosts AI innovation from Canadian SMEs with an expanded AI Compute Access Fund — https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html\nEvidence: Expanded Fund opens new call and announces funding for 45 Canadian companies — https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/backgrounder-government-of-canada-announces-support-for-45-canadian-companies-through-the-ai-compute-access-fund.html\nEvidence: Program Guide: AI Compute Access Fund — https://ised-isde.canada.ca/site/ised/en/canadian-sovereign-ai-compute-strategy/ai-compute-access-fund/program-guide-ai-compute-access-fund",
-      "date_published": "2026-11-27T01:18:15Z",
-      "external_url": "https://www.canada.ca/en/innovation-science-economic-development/news/2026/11/government-of-canada-boosts-the-ai-compute-access-fund-with-700-million-expansion.html",
-      "id": "urn:rase:ai:record:RSI-REC-6708728ccae93c06be36cfdb",
-      "summary": "The November 26 government release announces a new programme phase and funding recipients. The current call targets health and life sciences; assessment and contribution agreements remain necessary.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "Canada announces the expanded AI Compute Access Fund call and 45 recipients",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/canada-ai-compute-access-fund-expanded-call"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Ming-Image-0.2-Design official model card",
-            "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
-          },
-          {
-            "kind": "primary",
-            "title": "inclusionAI Ming-Image reference repository",
-            "url": "https://github.com/inclusionAI/Ming-Image"
-          },
-          {
-            "kind": "primary",
-            "title": "Ming-Image 0.2 Design model license",
-            "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/blob/main/LICENSE"
-          },
-          {
-            "kind": "primary",
-            "title": "Official X embed of the November 26 Ant Ling announcement",
-            "url": "https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FAntLingAGI%2Fstatus%2F2125916926048358827&omit_script=true"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 maker post announces Design weights and separately plans a later 0.2 Layer release.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T01:18:15Z.\nEvidence: Ming-Image-0.2-Design official model card — https://huggingface.co/inclusionAI/Ming-Image-0.2-Design\nEvidence: inclusionAI Ming-Image reference repository — https://github.com/inclusionAI/Ming-Image\nEvidence: Ming-Image 0.2 Design model license — https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/blob/main/LICENSE\nEvidence: Official X embed of the November 26 Ant Ling announcement — https://publish.twitter.com/oembed?url=https%3A%2F%2Fx.com%2FAntLingAGI%2Fstatus%2F2125916926048358827&omit_script=true",
-      "date_published": "2026-11-27T01:18:15Z",
-      "external_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
-      "id": "urn:rase:ai:record:RSI-REC-c90658a66d55d5943f5a1e9d",
-      "summary": "The November 26 maker post announces Design weights and separately plans a later 0.2 Layer release.",
-      "tags": [
-        "Generative video, audio, images, design & creative tools"
-      ],
-      "title": "inclusionAI announces Ming-Image 0.2 Design availability",
-      "url": "https://rasesolutions.com/ai/generative-video-audio-images-design-creative-tools/ming-image-0-2-design"
-    },
-    {
-      "_rase": {
-        "event_type": "significant_update",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Managed Service for Apache Airflow release notes",
-            "url": "https://docs.cloud.google.com/composer/docs/release-notes"
-          },
-          {
-            "kind": "primary",
-            "title": "Upgrade Managed Airflow environments",
-            "url": "https://docs.cloud.google.com/composer/docs/composer-3/upgrade-environments"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The new console check uses static workflow inspection to recommend compatibility changes without executing DAGs or upgrading the environment.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T01:28:40Z.\nEvidence: Managed Service for Apache Airflow release notes — https://docs.cloud.google.com/composer/docs/release-notes\nEvidence: Upgrade Managed Airflow environments — https://docs.cloud.google.com/composer/docs/composer-3/upgrade-environments",
-      "date_published": "2026-11-28T01:28:40Z",
-      "external_url": "https://docs.cloud.google.com/composer/docs/release-notes",
-      "id": "urn:rase:ai:record:RSI-REC-c53aad2bfb813465c9b2c416",
-      "summary": "The new console check uses static workflow inspection to recommend compatibility changes without executing DAGs or upgrading the environment.",
-      "tags": [
-        "Autonomous agents, MCP & workflow automation"
-      ],
-      "title": "Google documents the Managed Airflow agentic upgrade check",
-      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/managed-airflow-agentic-upgrade-check"
     }
   ],
   "language": "en",
