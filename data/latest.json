@@ -131,6 +131,36 @@
     },
     {
       "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-14"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "SenseTime: SenseNova 6.9 Flash launch",
+            "url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "SenseTime released SenseNova 6.9 Flash, describing combined understanding and generation for 3D scenes, code-driven video and business workflows. Its announcement provides API prices and named product access routes, while demonstrations and comparative results remain vendor claims.\n\nVerified development date: 2026-12-14 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-16T01:06:37Z.\nEvidence: SenseTime: SenseNova 6.9 Flash launch — https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+      "date_published": "2026-12-16T01:06:37Z",
+      "external_url": "https://www.sensetime.com/cn/news/sensenova-6-9-flash-launch-20261214-1902",
+      "id": "urn:rase:ai:record:RSI-REC-ad7aeeb5efbe25d36be8bed6",
+      "summary": "SenseTime released SenseNova 6.9 Flash, describing combined understanding and generation for 3D scenes, code-driven video and business workflows. Its announcement provides API prices and named product access routes, while demonstrations and comparative results remain vendor claims.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "SenseTime releases SenseNova 6.9 Flash for spatial and code-driven visual workflows",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/sensenova-6-9-flash"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1608,36 +1638,6 @@
       ],
       "title": "Nature Machine Intelligence publishes the MatInvent crystal-design study",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/matinvent-goal-directed-crystal-generation-research"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-            "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 publisher announcement makes a public explorer available for workload-specific llama.cpp results on two AMD hardware configurations.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T14:28:30Z.\nEvidence: Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon — https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "date_published": "2026-11-26T14:28:30Z",
-      "external_url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "id": "urn:rase:ai:record:RSI-REC-a37a023306e5cdfa72bbf8f0",
-      "summary": "The November 26 publisher announcement makes a public explorer available for workload-specific llama.cpp results on two AMD hardware configurations.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "ggml-org introduces llama.cpp AMD benchmark dashboard",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/llama-cpp-amd-benchmark-dashboard"
     }
   ],
   "language": "en",
