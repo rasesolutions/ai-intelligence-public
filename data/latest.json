@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-15"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic Economic Index data release: December 2026",
+            "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic published a monthly Claude-usage dataset covering data through October2026. The December release introduces a versioned series and revised sampling and classification, with an explicit warning to treat it as a new baseline rather than append it directly to earlier reports.\n\nVerified development date: 2026-12-15 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-16T14:00:37Z.\nEvidence: Anthropic Economic Index data release: December 2026 — https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "date_published": "2026-12-16T14:00:37Z",
+      "external_url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "id": "urn:rase:ai:record:RSI-REC-096861c7c154d154c160fda3",
+      "summary": "Anthropic published a monthly Claude-usage dataset covering data through October2026. The December release introduces a versioned series and revised sampling and classification, with an explicit warning to treat it as a new baseline rather than append it directly to earlier reports.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Anthropic releases a rebuilt monthly Economic Index dataset",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/anthropic-economic-index-december-2026-monthly-dataset"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1608,36 +1638,6 @@
       ],
       "title": "Nature Machine Intelligence publishes the cellular noise-scaling study",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/measurement-noise-scaling-for-cellular-representation-learning"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Accelerating inverse materials design using generative diffusion models with reinforcement learning",
-            "url": "https://www.nature.com/articles/s42256-026-01334-5"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 Version of Record reports reinforcement-learning optimization of diffusion models; the underlying preprint dates to November 2025.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T14:28:30Z.\nEvidence: Accelerating inverse materials design using generative diffusion models with reinforcement learning — https://www.nature.com/articles/s42256-026-01334-5",
-      "date_published": "2026-11-26T14:28:30Z",
-      "external_url": "https://www.nature.com/articles/s42256-026-01334-5",
-      "id": "urn:rase:ai:record:RSI-REC-52d42af725f142e592eaad6f",
-      "summary": "The November 26 Version of Record reports reinforcement-learning optimization of diffusion models; the underlying preprint dates to November 2025.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Nature Machine Intelligence publishes the MatInvent crystal-design study",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/matinvent-goal-directed-crystal-generation-research"
     }
   ],
   "language": "en",
