@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "research_publication",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-16"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Physical Intelligence: pi1 physical autonomy research",
+            "url": "https://www.pi.website/blog/pi1"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Physical Intelligence described a robot model that combines action training with perception and planning. Its demonstrations and evaluation are developer-reported; partner beta access does not establish a generally available robot product.\n\nVerified development date: 2026-12-16 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-17T14:14:13Z.\nEvidence: Physical Intelligence: pi1 physical autonomy research — https://www.pi.website/blog/pi1",
+      "date_published": "2026-12-17T14:14:13Z",
+      "external_url": "https://www.pi.website/blog/pi1",
+      "id": "urn:rase:ai:record:RSI-REC-36319992b446732a82fe45e0",
+      "summary": "Physical Intelligence described a robot model that combines action training with perception and planning. Its demonstrations and evaluation are developer-reported; partner beta access does not establish a generally available robot product.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Physical Intelligence presents pi1 for longer robot tasks",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/physical-intelligence-pi1"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1608,36 +1638,6 @@
       ],
       "title": "Nature Materials publishes tunable memristor research",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/tunable-diffusive-memristor-temporal-computing-study"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "New Zealand businesses report productivity gains from AI",
-            "url": "https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 report release covers adoption and self-reported effects; fieldwork and earlier survey planning are separate dates.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-26T14:28:30Z.\nEvidence: New Zealand businesses report productivity gains from AI — https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai",
-      "date_published": "2026-11-26T14:28:30Z",
-      "external_url": "https://www.mbie.govt.nz/about/news/new-zealand-businesses-report-productivity-gains-from-ai",
-      "id": "urn:rase:ai:record:RSI-REC-83f281ecff52677227dc3159",
-      "summary": "The November 26 report release covers adoption and self-reported effects; fieldwork and earlier survey planning are separate dates.",
-      "tags": [
-        "Business, finance, sales & productivity"
-      ],
-      "title": "MBIE and Stats NZ publish the 2026 business AI survey results",
-      "url": "https://rasesolutions.com/ai/business-finance-sales-productivity/new-zealand-2026-business-ai-adoption-survey-results"
     }
   ],
   "language": "en",
