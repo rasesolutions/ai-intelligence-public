@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-16"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic: Advancing Model Hardware Standard with Arm",
+            "url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic described Arm’s role in extending MHS from individual scientific devices toward networked equipment and constrained hardware. MHS remains in research preview, with open-source release still being prepared; the update does not establish general customer availability.\n\nVerified development date: 2026-12-16 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-17T01:07:09Z.\nEvidence: Anthropic: Advancing Model Hardware Standard with Arm — https://www.anthropic.com/news/model-hardware-standard-arm",
+      "date_published": "2026-12-17T01:07:09Z",
+      "external_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "id": "urn:rase:ai:record:RSI-REC-640ef5ac932dc22915942c61",
+      "summary": "Anthropic described Arm’s role in extending MHS from individual scientific devices toward networked equipment and constrained hardware. MHS remains in research preview, with open-source release still being prepared; the update does not establish general customer availability.",
+      "tags": [
+        "Autonomous agents, MCP & workflow automation"
+      ],
+      "title": "Anthropic details Arm’s co-development of the Model Hardware Standard",
+      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/model-hardware-standard-mhs"
+    },
+    {
+      "_rase": {
         "event_type": "research_publication",
         "original_event_date": {
           "certainty": "verified",
@@ -1608,36 +1638,6 @@
       ],
       "title": "MBIE and Stats NZ publish the 2026 business AI survey results",
       "url": "https://rasesolutions.com/ai/business-finance-sales-productivity/new-zealand-2026-business-ai-adoption-survey-results"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "A measurement noise scaling law for cellular representation learning",
-            "url": "https://www.nature.com/articles/s42256-026-01332-7"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 Version of Record reports research on measurement noise in cellular representation learning. The author preprint was first submitted in March 2025.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T01:18:15Z.\nEvidence: A measurement noise scaling law for cellular representation learning — https://www.nature.com/articles/s42256-026-01332-7",
-      "date_published": "2026-11-27T01:18:15Z",
-      "external_url": "https://www.nature.com/articles/s42256-026-01332-7",
-      "id": "urn:rase:ai:record:RSI-REC-2a65748f4135d643486c8551",
-      "summary": "The November 26 Version of Record reports research on measurement noise in cellular representation learning. The author preprint was first submitted in March 2025.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Nature Machine Intelligence publishes the cellular noise-scaling study",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/measurement-noise-scaling-for-cellular-representation-learning"
     }
   ],
   "language": "en",
