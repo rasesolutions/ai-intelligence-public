@@ -20,6 +20,96 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "Mistral: Mistral 5 Nano and Flash",
+            "url": "https://mistral.ai/news/mistral-5/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Mistral 5 Flash is the larger of the two preview models introduced by Mistral on December17. It combines text and image inputs with developer-facing tool use, while preview status and a custom open-weight licence remain material deployment considerations.\n\nVerified development date: 2026-12-17 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-18T14:18:11Z.\nEvidence: Mistral: Mistral 5 Nano and Flash — https://mistral.ai/news/mistral-5/",
+      "date_published": "2026-12-18T14:18:11Z",
+      "external_url": "https://mistral.ai/news/mistral-5/",
+      "id": "urn:rase:ai:record:RSI-REC-16c841023bec8e5fe961d275",
+      "summary": "Mistral 5 Flash is the larger of the two preview models introduced by Mistral on December17. It combines text and image inputs with developer-facing tool use, while preview status and a custom open-weight licence remain material deployment considerations.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Mistral 5 Flash enters public preview with API access and downloadable weights",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/mistral-5-flash"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-17"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Thinking Machines: Inkling Interaction",
+            "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Inkling Interaction introduces a real-time multimodal interaction system with voice, camera input and parallel tool activity. The public playground has US adult eligibility and session limits, and the preview terms restrict use to internal, non-commercial, non-production evaluation.\n\nVerified development date: 2026-12-17 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-18T14:18:11Z.\nEvidence: Thinking Machines: Inkling Interaction — https://thinkingmachines.ai/news/inkling-interaction/",
+      "date_published": "2026-12-18T14:18:11Z",
+      "external_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "id": "urn:rase:ai:record:RSI-REC-15288ed2c94846275442feae",
+      "summary": "Inkling Interaction introduces a real-time multimodal interaction system with voice, camera input and parallel tool activity. The public playground has US adult eligibility and session limits, and the preview terms restrict use to internal, non-commercial, non-production evaluation.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Thinking Machines previews Inkling Interaction for real-time voice and video",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/inkling-interaction"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-17"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Mistral: Mistral 5 Nano and Flash",
+            "url": "https://mistral.ai/news/mistral-5/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Mistral 5 Nano is the smaller of the two preview models introduced by Mistral on December17. It combines text and image inputs with developer-facing tool use, while preview status and a custom open-weight licence remain material deployment considerations.\n\nVerified development date: 2026-12-17 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-18T14:18:11Z.\nEvidence: Mistral: Mistral 5 Nano and Flash — https://mistral.ai/news/mistral-5/",
+      "date_published": "2026-12-18T14:18:11Z",
+      "external_url": "https://mistral.ai/news/mistral-5/",
+      "id": "urn:rase:ai:record:RSI-REC-d64401bdb1dc4cd8b6808c74",
+      "summary": "Mistral 5 Nano is the smaller of the two preview models introduced by Mistral on December17. It combines text and image inputs with developer-facing tool use, while preview status and a custom open-weight licence remain material deployment considerations.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Mistral 5 Nano enters public preview with API access and downloadable weights",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/mistral-5-nano"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-17"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "Anthropic: Introducing Claude Conjectures",
             "url": "https://www.anthropic.com/conjectures"
           }
@@ -1533,106 +1623,6 @@
       ],
       "title": "NEURA and Aragón announce the planned Physical AI hub",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/neura-gym-aragon-planned-physical-ai-hub"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "What’s new - AWS DevOps Agent",
-            "url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html"
-          },
-          {
-            "kind": "primary",
-            "title": "Autonomous incident response - AWS DevOps Agent: Fast agent",
-            "url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "AWS dates Fast agent to November 26. It runs alongside an investigation with narrower tools, labels its result Preliminary, and does not propose mitigation. Its runtime adds investigation time; the final cause may differ.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: What’s new - AWS DevOps Agent — https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html\nEvidence: Autonomous incident response - AWS DevOps Agent: Fast agent — https://docs.aws.amazon.com/devopsagent/latest/userguide/production-operations-autonomous-incident-response.html",
-      "date_published": "2026-11-28T14:29:33Z",
-      "external_url": "https://docs.aws.amazon.com/devopsagent/latest/userguide/whats-new.html",
-      "id": "urn:rase:ai:record:RSI-REC-e665bfad90a640053e1d47fd",
-      "summary": "AWS dates Fast agent to November 26. It runs alongside an investigation with narrower tools, labels its result Preliminary, and does not propose mitigation. Its runtime adds investigation time; the final cause may differ.",
-      "tags": [
-        "Autonomous agents, MCP & workflow automation"
-      ],
-      "title": "AWS documents Fast agent preliminary incident analysis",
-      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/aws-devops-agent-fast-agent-investigations"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Volvo Cars trains Hexagon Robotics’ humanoids for manufacturing",
-            "url": "https://www.volvocars.com/uk/media/press-releases/5B712552CE36E240/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 notice describes task training before planned 2027 factory use.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T14:37:09Z.\nEvidence: Volvo Cars trains Hexagon Robotics’ humanoids for manufacturing — https://www.volvocars.com/uk/media/press-releases/5B712552CE36E240/",
-      "date_published": "2026-11-27T14:37:09Z",
-      "external_url": "https://www.volvocars.com/uk/media/press-releases/5B712552CE36E240/",
-      "id": "urn:rase:ai:record:RSI-REC-b15a7d577bfc1240ded98f55",
-      "summary": "The November 26 notice describes task training before planned 2027 factory use.",
-      "tags": [
-        "Transportation, manufacturing, agriculture & energy"
-      ],
-      "title": "Volvo announces AEON training at Ghent",
-      "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/volvo-cars-hexagon-aeon-factory-training-programme"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Kioxia and NVIDIA collaborate to expand effective high-bandwidth memory capacity with SSDs",
-            "url": "https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html"
-          },
-          {
-            "kind": "primary",
-            "title": "Kioxia Japanese original: SSD-based effective-memory expansion evaluation with NVIDIA",
-            "url": "https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 issuer account describes SSD-backed dataset-access evaluation, not a commercial HBM release.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T14:37:09Z.\nEvidence: Kioxia and NVIDIA collaborate to expand effective high-bandwidth memory capacity with SSDs — https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html\nEvidence: Kioxia Japanese original: SSD-based effective-memory expansion evaluation with NVIDIA — https://www.kioxia.com/ja-jp/business/news/2026/20261126-1.html",
-      "date_published": "2026-11-27T14:37:09Z",
-      "external_url": "https://www.kioxia.com/en-jp/business/news/2026/20261126-1.html",
-      "id": "urn:rase:ai:record:RSI-REC-8b635730f0ef1ee36ddf36c9",
-      "summary": "The November 26 issuer account describes SSD-backed dataset-access evaluation, not a commercial HBM release.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "Kioxia reports its NVIDIA SCADA memory proof of concept",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/kioxia-nvidia-ssd-backed-gpu-memory-proof-of-concept"
     }
   ],
   "language": "en",
