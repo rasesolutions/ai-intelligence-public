@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-17"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic: Introducing Claude Conjectures",
+            "url": "https://www.anthropic.com/conjectures"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic introduced a catalog of AI-assisted biological research candidates and a program to support follow-up experiments. The proposals remain conjectures; publication in the catalog does not establish a validated discovery or treatment.\n\nVerified development date: 2026-12-17 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-18T01:04:10Z.\nEvidence: Anthropic: Introducing Claude Conjectures — https://www.anthropic.com/conjectures",
+      "date_published": "2026-12-18T01:04:10Z",
+      "external_url": "https://www.anthropic.com/conjectures",
+      "id": "urn:rase:ai:record:RSI-REC-5c862812097fff7995d824fc",
+      "summary": "Anthropic introduced a catalog of AI-assisted biological research candidates and a program to support follow-up experiments. The proposals remain conjectures; publication in the catalog does not establish a validated discovery or treatment.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Anthropic opens Claude Conjectures for scientific follow-up",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/claude-conjectures"
+    },
+    {
+      "_rase": {
         "event_type": "research_publication",
         "original_event_date": {
           "certainty": "verified",
@@ -1603,41 +1633,6 @@
       ],
       "title": "Kioxia reports its NVIDIA SCADA memory proof of concept",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/kioxia-nvidia-ssd-backed-gpu-memory-proof-of-concept"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Tunable diffusive memristor arrays for neuromorphic temporal computing",
-            "url": "https://www.nature.com/articles/s41563-026-02815-z"
-          },
-          {
-            "kind": "primary",
-            "title": "HOTS using diffusive memristor — author code repository",
-            "url": "https://github.com/Yunzhiumass/HOTS-using-diffusive-memristor"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 journal publication describes prototype temporal-computing hardware.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T14:37:09Z.\nEvidence: Tunable diffusive memristor arrays for neuromorphic temporal computing — https://www.nature.com/articles/s41563-026-02815-z\nEvidence: HOTS using diffusive memristor — author code repository — https://github.com/Yunzhiumass/HOTS-using-diffusive-memristor",
-      "date_published": "2026-11-27T14:37:09Z",
-      "external_url": "https://www.nature.com/articles/s41563-026-02815-z",
-      "id": "urn:rase:ai:record:RSI-REC-ef4e9c500679c4c0cf8ef41c",
-      "summary": "The November 26 journal publication describes prototype temporal-computing hardware.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Nature Materials publishes tunable memristor research",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/tunable-diffusive-memristor-temporal-computing-study"
     }
   ],
   "language": "en",
