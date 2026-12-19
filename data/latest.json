@@ -15,6 +15,66 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI introduced GPT-Live-1.2 for concurrent speech and visual interaction. The announcement distinguishes paid-plan mobile video and screen sharing from the Quip voice variant used on Free and Go,and describes developer API access separately.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-19T01:09:39Z.\nEvidence: OpenAI: Introducing GPT-Live-1.2 with full-duplex video — https://openai.com/index/introducing-gpt-live-1-2/",
+      "date_published": "2026-12-19T01:09:39Z",
+      "external_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "id": "urn:rase:ai:record:RSI-REC-19209410240d0256332c1b87",
+      "summary": "OpenAI introduced GPT-Live-1.2 for concurrent speech and visual interaction. The announcement distinguishes paid-plan mobile video and screen sharing from the Quip voice variant used on Free and Go,and describes developer API access separately.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "GPT-Live-1.2 brings simultaneous speech and live video to ChatGPT and the API",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/gpt-live-1-2"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI: Measuring human oversight of agent-mediated AI research",
+            "url": "https://openai.com/index/human-oversight-of-ai-research/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "An internal OpenAI study examines research-design choices made by coding agents and how well employees understood them. It identifies oversight gaps while emphasizing that retrospective questions and a single organization provide a limited view of actual research practice.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-19T01:09:39Z.\nEvidence: OpenAI: Measuring human oversight of agent-mediated AI research — https://openai.com/index/human-oversight-of-ai-research/",
+      "date_published": "2026-12-19T01:09:39Z",
+      "external_url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "id": "urn:rase:ai:record:RSI-REC-8d8ebbd949991fde9b4ed7ae",
+      "summary": "An internal OpenAI study examines research-design choices made by coding agents and how well employees understood them. It identifies oversight gaps while emphasizing that retrospective questions and a single organization provide a limited view of actual research practice.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "OpenAI studies whether researchers understand consequential agent decisions",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/human-oversight-of-agent-mediated-ai-research-study"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-12-17"
         },
         "sources": [
@@ -98,6 +158,36 @@
       ],
       "title": "Mistral 5 Nano enters public preview with API access and downloadable weights",
       "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/mistral-5-nano"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-17"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Meta: Introducing Muse Realtime Voice",
+            "url": "https://research.meta.ai/blog/muse-realtime-voice"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Muse Realtime Voice adds speech interaction to a developer-operated agent. Its voice layer can delegate work to another backend while continuing the conversation; API access,server integration and usage costs are distinct from the existing consumer Muse experience.\n\nVerified development date: 2026-12-17 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-19T01:09:39Z.\nEvidence: Meta: Introducing Muse Realtime Voice — https://research.meta.ai/blog/muse-realtime-voice",
+      "date_published": "2026-12-19T01:09:39Z",
+      "external_url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "id": "urn:rase:ai:record:RSI-REC-fe7136f7ed6f7b6d335039ff",
+      "summary": "Muse Realtime Voice adds speech interaction to a developer-operated agent. Its voice layer can delegate work to another backend while continuing the conversation; API access,server integration and usage costs are distinct from the existing consumer Muse experience.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Meta opens Muse Realtime Voice to developers through its Model API",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/muse-realtime-voice"
     },
     {
       "_rase": {
@@ -1483,146 +1573,6 @@
       ],
       "title": "ITA publishes on-demand SI export consortium notice",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/american-si-exports-program-on-demand-consortia-notice"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release)",
-            "url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Map 2.0 maker project page",
-            "url": "https://technology.robbyant.com/lingbot-map-v2"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Map 2.0 maker repository",
-            "url": "https://github.com/Robbyant/lingbot-map-v2"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Map 2.0 current maker README",
-            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/README.md"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Map 2.0 original-code license",
-            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/LICENSE.txt"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Map 2.0 third-party notices",
-            "url": "https://github.com/Robbyant/lingbot-map-v2/blob/main/LICENSES/THIRD_PARTY.md"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 issuer notice introduces the mapping research; project documentation distinguishes the gated causal base from the GCR report system.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release) — https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726\nEvidence: LingBot-Map 2.0 maker project page — https://technology.robbyant.com/lingbot-map-v2\nEvidence: LingBot-Map 2.0 maker repository — https://github.com/Robbyant/lingbot-map-v2\nEvidence: LingBot-Map 2.0 current maker README — https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/README.md\nEvidence: LingBot-Map 2.0 original-code license — https://raw.githubusercontent.com/Robbyant/lingbot-map-v2/main/LICENSE.txt\nEvidence: LingBot-Map 2.0 third-party notices — https://github.com/Robbyant/lingbot-map-v2/blob/main/LICENSES/THIRD_PARTY.md",
-      "date_published": "2026-11-28T14:29:33Z",
-      "external_url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726",
-      "id": "urn:rase:ai:record:RSI-REC-21553f813f5e01d6d808fad1",
-      "summary": "The November 27 issuer notice introduces the mapping research; project documentation distinguishes the gated causal base from the GCR report system.",
-      "tags": [
-        "Robotics, humanoids, household robots & physical AI"
-      ],
-      "title": "Robbyant announces LingBot-Map 2.0 research",
-      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/lingbot-map-2-0"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Learning beyond rigid manipulation with hybrid soft-rigid robots",
-            "url": "https://www.nature.com/articles/s41467-026-79571-w"
-          },
-          {
-            "kind": "primary",
-            "title": "Learning Beyond Rigid Manipulation with Hybrid Soft-Rigid Robots: preprint history",
-            "url": "https://arxiv.org/abs/2410.07787"
-          },
-          {
-            "kind": "primary",
-            "title": "Hybrid soft-rigid robots: author preprint v4",
-            "url": "https://arxiv.org/html/2410.07787v4"
-          },
-          {
-            "kind": "primary",
-            "title": "Hybrid soft-rigid robot ROS workspace",
-            "url": "https://github.com/MRamirez25/hybrid_ws"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 accepted journal article follows earlier preprint versions; it does not establish first hardware availability.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T01:28:40Z.\nEvidence: Learning beyond rigid manipulation with hybrid soft-rigid robots — https://www.nature.com/articles/s41467-026-79571-w\nEvidence: Learning Beyond Rigid Manipulation with Hybrid Soft-Rigid Robots: preprint history — https://arxiv.org/abs/2410.07787\nEvidence: Hybrid soft-rigid robots: author preprint v4 — https://arxiv.org/html/2410.07787v4\nEvidence: Hybrid soft-rigid robot ROS workspace — https://github.com/MRamirez25/hybrid_ws",
-      "date_published": "2026-11-28T01:28:40Z",
-      "external_url": "https://www.nature.com/articles/s41467-026-79571-w",
-      "id": "urn:rase:ai:record:RSI-REC-d014989ee6dabbd3807108f9",
-      "summary": "The November 26 accepted journal article follows earlier preprint versions; it does not establish first hardware availability.",
-      "tags": [
-        "Robotics, humanoids, household robots & physical AI"
-      ],
-      "title": "Hybrid soft-rigid manipulation study receives journal publication",
-      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/hybrid-soft-rigid-robot-imitation-learning-study"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-26"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "NEURA Robotics, Aragón and Costa Group announce a planned Physical AI hub",
-            "url": "https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/"
-          },
-          {
-            "kind": "primary",
-            "title": "Government of Aragón describes the NEURA Gym agreement",
-            "url": "https://pro.aragonhoy.es/presidencia-de-gobierno/neura-robotics-desarrollara-aragon-nuevo-motor-crecimiento-industrial-puesta-marcha-neura-gym-107206"
-          },
-          {
-            "kind": "primary",
-            "title": "Aragón government dated news listing — November 26, 2026",
-            "url": "https://pro.aragonhoy.es/portada-dia"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 26 regional announcement describes an MOU-backed training hub and test zone; opening remains planned.\n\nVerified development date: 2026-11-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-27T14:37:09Z.\nEvidence: NEURA Robotics, Aragón and Costa Group announce a planned Physical AI hub — https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/\nEvidence: Government of Aragón describes the NEURA Gym agreement — https://pro.aragonhoy.es/presidencia-de-gobierno/neura-robotics-desarrollara-aragon-nuevo-motor-crecimiento-industrial-puesta-marcha-neura-gym-107206\nEvidence: Aragón government dated news listing — November 26, 2026 — https://pro.aragonhoy.es/portada-dia",
-      "date_published": "2026-11-27T14:37:09Z",
-      "external_url": "https://neura-robotics.com/neura-robotics-aragon-government-costa-group-physical-ai/",
-      "id": "urn:rase:ai:record:RSI-REC-7bce2d3e3d93e9c873935ca8",
-      "summary": "The November 26 regional announcement describes an MOU-backed training hub and test zone; opening remains planned.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "NEURA and Aragón announce the planned Physical AI hub",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/neura-gym-aragon-planned-physical-ai-hub"
     }
   ],
   "language": "en",
