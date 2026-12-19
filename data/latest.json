@@ -20,6 +20,36 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "Meta: Muse Glimmer1.5",
+            "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Muse Glimmer1.5 is a downloadable model for technical teams evaluating local coding and agent workflows. Current documentation distinguishes the new version's multimodal inputs and checkpoints from Glimmer1.0,and identifies Apache2.0 as the weights licence.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-19T14:06:42Z.\nEvidence: Meta: Muse Glimmer1.5 — https://research.meta.ai/blog/muse-glimmer-1-5",
+      "date_published": "2026-12-19T14:06:42Z",
+      "external_url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "id": "urn:rase:ai:record:RSI-REC-d4211622f422ebb31757e0f3",
+      "summary": "Muse Glimmer1.5 is a downloadable model for technical teams evaluating local coding and agent workflows. Current documentation distinguishes the new version's multimodal inputs and checkpoints from Glimmer1.0,and identifies Apache2.0 as the weights licence.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Meta releases Muse Glimmer1.5 with local multimodal model weights",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/muse-glimmer-1-5"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
             "url": "https://openai.com/index/introducing-gpt-live-1-2/"
           }
@@ -38,6 +68,36 @@
       ],
       "title": "GPT-Live-1.2 brings simultaneous speech and live video to ChatGPT and the API",
       "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/gpt-live-1-2"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Google: Introducing Gemini Helium",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Gemini Helium is a hosted model introduced for frequent application tasks and multi-step workflows. Google describes developer and consumer rollouts with different access routes; plan eligibility,model selection and actual workload costs remain distinct checks.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-19T14:06:42Z.\nEvidence: Google: Introducing Gemini Helium — https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "date_published": "2026-12-19T14:06:42Z",
+      "external_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "id": "urn:rase:ai:record:RSI-REC-97fc885b5eca1a8a449096cc",
+      "summary": "Gemini Helium is a hosted model introduced for frequent application tasks and multi-step workflows. Google describes developer and consumer rollouts with different access routes; plan eligibility,model selection and actual workload costs remain distinct checks.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Google introduces Gemini Helium for high-volume hosted workflows",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/gemini-helium"
     },
     {
       "_rase": {
@@ -1498,81 +1558,6 @@
       ],
       "title": "UniCast receives accepted journal publication",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/unicast-multi-lead-time-weather-prediction-research"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Safe, automated bug discovery and fixing with Prospero",
-            "url": "https://nullprogram.com/blog/2026/11/27/"
-          },
-          {
-            "kind": "primary",
-            "title": "Prospero: a new coding harness for a more civilized age",
-            "url": "https://nullprogram.com/blog/2026/10/31/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 article describes the developer's containment and relay design. This dates publication of the account, not the October 31 harness introduction or a new availability milestone.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Safe, automated bug discovery and fixing with Prospero — https://nullprogram.com/blog/2026/11/27/\nEvidence: Prospero: a new coding harness for a more civilized age — https://nullprogram.com/blog/2026/10/31/",
-      "date_published": "2026-11-28T14:29:33Z",
-      "external_url": "https://nullprogram.com/blog/2026/11/27/",
-      "id": "urn:rase:ai:record:RSI-REC-bc0f08826cb71d0f079f1f1d",
-      "summary": "The November 27 article describes the developer's containment and relay design. This dates publication of the account, not the October 31 harness introduction or a new availability milestone.",
-      "tags": [
-        "AI software development & programming"
-      ],
-      "title": "Prospero developer publishes a container-based fuzzing workflow",
-      "url": "https://rasesolutions.com/ai/ai-software-development-programming/prospero-container-based-fuzzing-technical-account"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities",
-            "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm"
-          },
-          {
-            "kind": "primary",
-            "title": "Official Federal Register metadata for document 2026-24107",
-            "url": "https://www.federalregister.gov/api/v1/documents/2026-24107.json"
-          },
-          {
-            "kind": "primary",
-            "title": "Commerce designates SI export packages and announces next phase",
-            "url": "https://www.trade.gov/press-release/department-commerce-designates-si-export-packages-announces-next-phase-american-si"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 Federal Register notice documents requirements for the previously announced pathway; November 30 intake remains prospective.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T01:28:40Z.\nEvidence: American SI Exports Program; On-Demand Consortia for Specific Foreign Opportunities — https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm\nEvidence: Official Federal Register metadata for document 2026-24107 — https://www.federalregister.gov/api/v1/documents/2026-24107.json\nEvidence: Commerce designates SI export packages and announces next phase — https://www.trade.gov/press-release/department-commerce-designates-si-export-packages-announces-next-phase-american-si",
-      "date_published": "2026-11-28T01:28:40Z",
-      "external_url": "https://www.govinfo.gov/content/pkg/FR-2026-11-27/html/2026-24107.htm",
-      "id": "urn:rase:ai:record:RSI-REC-04a7a7c837135f9eeab5892a",
-      "summary": "The November 27 Federal Register notice documents requirements for the previously announced pathway; November 30 intake remains prospective.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "ITA publishes on-demand SI export consortium notice",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/american-si-exports-program-on-demand-consortia-notice"
     }
   ],
   "language": "en",
