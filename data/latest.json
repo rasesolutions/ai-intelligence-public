@@ -50,6 +50,66 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "Anthropic: Expanding safeguards on AI research",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic disclosed changes affecting Claude assistance with large-language-model research. Its announcement separates training changes already associated with public models from request blocks planned for the next Opus,and says ordinary coding and non-LLM machine learning are not the target.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-20T01:01:32Z.\nEvidence: Anthropic: Expanding safeguards on AI research — https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "date_published": "2026-12-20T01:01:32Z",
+      "external_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "id": "urn:rase:ai:record:RSI-REC-cc40bc204dc0cb912920b40f",
+      "summary": "Anthropic disclosed changes affecting Claude assistance with large-language-model research. Its announcement separates training changes already associated with public models from request blocks planned for the next Opus,and says ordinary coding and non-LLM machine learning are not the target.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Anthropic distinguishes current training safeguards from planned AI-research blocks",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/anthropic-ai-research-safeguard-expansion"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Muse: Introducing Interests connector",
+            "url": "https://muse.ai/blog/muse-interests-connector"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Muse introduced Interests,a connector that can share a summary of preferences with other profiles in a Meta Account. The company describes user controls and a new-user default,while separating the connector rollout from a later earliest date for advertising personalization.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-20T01:01:32Z.\nEvidence: Muse: Introducing Interests connector — https://muse.ai/blog/muse-interests-connector",
+      "date_published": "2026-12-20T01:01:32Z",
+      "external_url": "https://muse.ai/blog/muse-interests-connector",
+      "id": "urn:rase:ai:record:RSI-REC-f460e7aa121d2684e3e8f8d3",
+      "summary": "Muse introduced Interests,a connector that can share a summary of preferences with other profiles in a Meta Account. The company describes user controls and a new-user default,while separating the connector rollout from a later earliest date for advertising personalization.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Muse announces an interests-summary connector for Meta personalization",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/muse-interests-connector"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "OpenAI: Introducing GPT-Live-1.2 with full-duplex video",
             "url": "https://openai.com/index/introducing-gpt-live-1-2/"
           }
@@ -1478,86 +1538,6 @@
       ],
       "title": "Robbyant announces LingBot-Navi research",
       "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/lingbot-navi"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Generating proteins with computationally predicted functions and multiple states via multimodal diffusion",
-            "url": "https://www.nature.com/articles/s42256-026-01329-2"
-          },
-          {
-            "kind": "primary",
-            "title": "ProDiT author implementation",
-            "url": "https://github.com/bjing2016/ProDiT"
-          },
-          {
-            "kind": "primary",
-            "title": "ProDiT current author README",
-            "url": "https://raw.githubusercontent.com/bjing2016/ProDiT/main/README.md"
-          },
-          {
-            "kind": "primary",
-            "title": "Generating functional and multistate proteins with a multimodal diffusion transformer",
-            "url": "https://www.biorxiv.org/content/10.1101/2025.09.03.672144v2"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 journal article reports computational multimodal protein design, following an earlier preprint.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T01:28:40Z.\nEvidence: Generating proteins with computationally predicted functions and multiple states via multimodal diffusion — https://www.nature.com/articles/s42256-026-01329-2\nEvidence: ProDiT author implementation — https://github.com/bjing2016/ProDiT\nEvidence: ProDiT current author README — https://raw.githubusercontent.com/bjing2016/ProDiT/main/README.md\nEvidence: Generating functional and multistate proteins with a multimodal diffusion transformer — https://www.biorxiv.org/content/10.1101/2025.09.03.672144v2",
-      "date_published": "2026-11-28T01:28:40Z",
-      "external_url": "https://www.nature.com/articles/s42256-026-01329-2",
-      "id": "urn:rase:ai:record:RSI-REC-dde22d045803084844470e18",
-      "summary": "The November 27 journal article reports computational multimodal protein design, following an earlier preprint.",
-      "tags": [
-        "Healthcare, biotechnology & medical AI"
-      ],
-      "title": "ProDiT study published in Nature Machine Intelligence",
-      "url": "https://rasesolutions.com/ai/healthcare-biotechnology-medical-ai/prodit-multimodal-protein-design-research"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "UniCast: a universal model for multi-lead-time and modality-specific predictions",
-            "url": "https://www.nature.com/articles/s41612-026-01591-6"
-          },
-          {
-            "kind": "primary",
-            "title": "UniCast official reference implementation README",
-            "url": "https://raw.githubusercontent.com/Yumenomae/UniCast/main/README.md"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 accepted article presents the weather-prediction research. Public reference code has separate access and data limitations; no original preprint, software or operational-service launch is assigned this date.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-29T01:27:08Z.\nEvidence: UniCast: a universal model for multi-lead-time and modality-specific predictions — https://www.nature.com/articles/s41612-026-01591-6\nEvidence: UniCast official reference implementation README — https://raw.githubusercontent.com/Yumenomae/UniCast/main/README.md",
-      "date_published": "2026-11-29T01:27:08Z",
-      "external_url": "https://www.nature.com/articles/s41612-026-01591-6",
-      "id": "urn:rase:ai:record:RSI-REC-d258af42df0cfe0e8985c8e5",
-      "summary": "The November 27 accepted article presents the weather-prediction research. Public reference code has separate access and data limitations; no original preprint, software or operational-service launch is assigned this date.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "UniCast receives accepted journal publication",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/unicast-multi-lead-time-weather-prediction-research"
     }
   ],
   "language": "en",
