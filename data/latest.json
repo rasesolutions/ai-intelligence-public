@@ -80,6 +80,36 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "NVIDIA Research: Five controls for computer-use agents",
+            "url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "NVIDIA published a research framework for studying agents that act through desktops,browsers and terminals. Its December18disclosure emphasizes controls enforced by surrounding software rather than relying on a model to respect every instruction.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-21T01:16:59Z.\nEvidence: NVIDIA Research: Five controls for computer-use agents — https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "date_published": "2026-12-21T01:16:59Z",
+      "external_url": "https://research.nvidia.com/ai-security/five-controls-help-keep-computer-use-agents-within-scope",
+      "id": "urn:rase:ai:record:RSI-REC-b9e0ca1beb82e90abbd4c27e",
+      "summary": "NVIDIA published a research framework for studying agents that act through desktops,browsers and terminals. Its December18disclosure emphasizes controls enforced by surrounding software rather than relying on a model to respect every instruction.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "NVIDIA shares NOCA for computer-use security experiments",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/nvidia-open-computer-agent-noca"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "Muse: Introducing Interests connector",
             "url": "https://muse.ai/blog/muse-interests-connector"
           }
@@ -188,6 +218,36 @@
       ],
       "title": "OpenAI studies whether researchers understand consequential agent decisions",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/human-oversight-of-agent-mediated-ai-research-study"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-18"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "LongCat platform change log",
+            "url": "https://longcat.ai/platform/docs/change-log"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Meituan lists LongCat-2.6-Flash-Preview on its model platform. Its official change log dates the preview to December18; the current quick start describes access through an account and API key.\n\nVerified development date: 2026-12-18 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-21T01:16:59Z.\nEvidence: LongCat platform change log — https://longcat.ai/platform/docs/change-log",
+      "date_published": "2026-12-21T01:16:59Z",
+      "external_url": "https://longcat.ai/platform/docs/change-log",
+      "id": "urn:rase:ai:record:RSI-REC-23b112238790c4a8651e7274",
+      "summary": "Meituan lists LongCat-2.6-Flash-Preview on its model platform. Its official change log dates the preview to December18; the current quick start describes access through an account and API key.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "LongCat adds a Flash preview to its developer API",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/longcat-2-6-flash-preview"
     },
     {
       "_rase": {
@@ -1458,86 +1518,6 @@
       ],
       "title": "AWS announces Neptune Graph Sessions availability",
       "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/amazon-neptune-graph-sessions"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "FoxBrain v2.1: HHRI model and Taiwan Sovereign AI Benchmark report",
-            "url": "https://hhri.foxconn.com/en/news/679"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 issuer publication describes a 31B model and Taiwan-specific evaluation; it does not establish first public access or general commercial availability.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: FoxBrain v2.1: HHRI model and Taiwan Sovereign AI Benchmark report — https://hhri.foxconn.com/en/news/679",
-      "date_published": "2026-11-28T14:29:33Z",
-      "external_url": "https://hhri.foxconn.com/en/news/679",
-      "id": "urn:rase:ai:record:RSI-REC-a923d276b9fe055b150364b0",
-      "summary": "The November 27 issuer publication describes a 31B model and Taiwan-specific evaluation; it does not establish first public access or general commercial availability.",
-      "tags": [
-        "Foundation models, assistants & multimodal AI"
-      ],
-      "title": "HHRI publishes its FoxBrain v2.1 model and benchmark account",
-      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/foxbrain-v2-1"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release)",
-            "url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Navi maker project page",
-            "url": "https://technology.robbyant.com/lingbot-navi"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Navi maker repository",
-            "url": "https://github.com/Robbyant/lingbot-navi"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Navi current maker README",
-            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/README.md"
-          },
-          {
-            "kind": "primary",
-            "title": "LingBot-Navi source-code license",
-            "url": "https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/LICENSE"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 27 issuer announcement describes reusable spatial memory for navigation, following the repository’s November 26 resource release.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Robbyant announces LingBot-Map 2.0 and LingBot-Navi (issuer Business Wire release) — https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726\nEvidence: LingBot-Navi maker project page — https://technology.robbyant.com/lingbot-navi\nEvidence: LingBot-Navi maker repository — https://github.com/Robbyant/lingbot-navi\nEvidence: LingBot-Navi current maker README — https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/README.md\nEvidence: LingBot-Navi source-code license — https://raw.githubusercontent.com/Robbyant/lingbot-navi/main/LICENSE",
-      "date_published": "2026-11-28T14:29:33Z",
-      "external_url": "https://www.sttinfo.fi/tiedote/72542772/robbyant-open-sources-lingbot-map-20-and-lingbot-navi-enabling-long-term-spatial-memory-and-autonomous-navigation-for-robots?publisherId=58763726",
-      "id": "urn:rase:ai:record:RSI-REC-d4484fad7a277acbad861ec9",
-      "summary": "The November 27 issuer announcement describes reusable spatial memory for navigation, following the repository’s November 26 resource release.",
-      "tags": [
-        "Robotics, humanoids, household robots & physical AI"
-      ],
-      "title": "Robbyant announces LingBot-Navi research",
-      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/lingbot-navi"
     }
   ],
   "language": "en",
