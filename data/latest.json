@@ -15,6 +15,66 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-21"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI news index",
+            "url": "https://openai.com/news/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI announced Voyager,a partnership program for selected companies and researchers. GPT-Ada is its first model; access is organized around specific use cases rather than a general public release.\n\nVerified development date: 2026-12-21 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-22T01:04:38Z.\nEvidence: OpenAI news index — https://openai.com/news/",
+      "date_published": "2026-12-22T01:04:38Z",
+      "external_url": "https://openai.com/news/",
+      "id": "urn:rase:ai:record:RSI-REC-17378ada26b7f76c6caf4720",
+      "summary": "OpenAI announced Voyager,a partnership program for selected companies and researchers. GPT-Ada is its first model; access is organized around specific use cases rather than a general public release.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "OpenAI introduces Voyager for selected research and enterprise partnerships",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/openai-voyager-partnership-program"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-21"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI GPT-Ada physics disclosure",
+            "url": "https://openai.com/index/gpt-ada-physics/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI highlighted a preprint by De Luca,Silverstein and Torroba on an M-theory model developed with GPT-Ada. The paper studies a conditional theoretical construction; it does not establish an observed explanation of our universe.\n\nVerified development date: 2026-12-21 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-22T01:04:38Z.\nEvidence: OpenAI GPT-Ada physics disclosure — https://openai.com/index/gpt-ada-physics/",
+      "date_published": "2026-12-22T01:04:38Z",
+      "external_url": "https://openai.com/index/gpt-ada-physics/",
+      "id": "urn:rase:ai:record:RSI-REC-fb8de5e00fa3fc604c7c607e",
+      "summary": "OpenAI highlighted a preprint by De Luca,Silverstein and Torroba on an M-theory model developed with GPT-Ada. The paper studies a conditional theoretical construction; it does not establish an observed explanation of our universe.",
+      "tags": [
+        "Education, research & scientific discovery"
+      ],
+      "title": "Physicists describe an AI-assisted theoretical model of accelerated expansion",
+      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/gpt-ada-assisted-m-theory-cosmology-preprint"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-12-18"
         },
         "sources": [
@@ -1458,66 +1518,6 @@
       ],
       "title": "LeMat-GenBench receives accepted journal publication",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/lemat-genbench-crystal-generator-benchmarking-research"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-28"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "TransRBP accepted Nature Communications article",
-            "url": "https://www.nature.com/articles/s41467-026-79776-z"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "An accepted Nature Communications paper studies RNA-binding regulation using sequence and methylation information; clinical utility is not established.\n\nVerified development date: 2026-11-28 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-29T14:20:12Z.\nEvidence: TransRBP accepted Nature Communications article — https://www.nature.com/articles/s41467-026-79776-z",
-      "date_published": "2026-11-29T14:20:12Z",
-      "external_url": "https://www.nature.com/articles/s41467-026-79776-z",
-      "id": "urn:rase:ai:record:RSI-REC-f8d40f4f76b32e79442eabe8",
-      "summary": "An accepted Nature Communications paper studies RNA-binding regulation using sequence and methylation information; clinical utility is not established.",
-      "tags": [
-        "Healthcare, medical AI & biotechnology"
-      ],
-      "title": "TransRBP receives accepted journal publication",
-      "url": "https://rasesolutions.com/ai/healthcare-medical-ai-biotechnology/transrbp-rna-binding-research"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-27"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Amazon Neptune introduces Neptune Graph Sessions",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The new mode starts smaller per-task graphs and suspends idle compute while retaining graph data.\n\nVerified development date: 2026-11-27 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T01:28:40Z.\nEvidence: Amazon Neptune introduces Neptune Graph Sessions — https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available/",
-      "date_published": "2026-11-28T01:28:40Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available/",
-      "id": "urn:rase:ai:record:RSI-REC-6d09879b37e0414ea13e1241",
-      "summary": "The new mode starts smaller per-task graphs and suspends idle compute while retaining graph data.",
-      "tags": [
-        "AI infrastructure, hardware & open-source"
-      ],
-      "title": "AWS announces Neptune Graph Sessions availability",
-      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/amazon-neptune-graph-sessions"
     }
   ],
   "language": "en",
