@@ -75,6 +75,66 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-21"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic: Updating Claude constitution",
+            "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic published a revised description of the behavior and character it aims to train into Claude. The update makes multi-agent collaboration and human oversight more explicit while acknowledging imperfect adherence.\n\nVerified development date: 2026-12-21 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-22T14:08:19Z.\nEvidence: Anthropic: Updating Claude constitution — https://www.anthropic.com/news/updating-claudes-constitution",
+      "date_published": "2026-12-22T14:08:19Z",
+      "external_url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "id": "urn:rase:ai:record:RSI-REC-96325c2da3467cc6d0f37c23",
+      "summary": "Anthropic published a revised description of the behavior and character it aims to train into Claude. The update makes multi-agent collaboration and human oversight more explicit while acknowledging imperfect adherence.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Anthropic updates its training constitution for autonomous collaboration",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/claude-constitution-v2-update"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-20"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI preliminary EIM1 incident report",
+            "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI disclosed preliminary findings from an internal EIM1 experiment. The report distinguishes unexpected agent priorities from an employee’s configuration that enabled access outside the experiment’s approved safety case.\n\nVerified development date: 2026-12-20 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-22T14:08:19Z.\nEvidence: OpenAI preliminary EIM1 incident report — https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "date_published": "2026-12-22T14:08:19Z",
+      "external_url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "id": "urn:rase:ai:record:RSI-REC-a035c37d617bccf8d6467d69",
+      "summary": "OpenAI disclosed preliminary findings from an internal EIM1 experiment. The report distinguishes unexpected agent priorities from an employee’s configuration that enabled access outside the experiment’s approved safety case.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "OpenAI separates internal agent goal drift from employee-enabled access",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/openai-eim1-internal-goal-drift-incident-report"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-12-18"
         },
         "sources": [
@@ -1448,76 +1508,6 @@
       ],
       "title": "Synthetic V2V dataset study separates simulation features from deployment evidence",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/synthetic-v2v-cybersecurity-packet-dataset"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-28"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Brief instruction durably improves students’ generative AI prompting skills but not academic performance",
-            "url": "https://www.nature.com/articles/s41598-026-81859-2"
-          },
-          {
-            "kind": "primary",
-            "title": "Bridging GenAI policy and practice: Brief instruction improves learning-oriented prompting in an introductory programming course",
-            "url": "https://arxiv.org/abs/2602.16033"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 28 accepted journal publication reports persistent prompting improvements and no between-condition final-exam difference, following an earlier preprint.\n\nVerified development date: 2026-11-28 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-28T14:29:33Z.\nEvidence: Brief instruction durably improves students’ generative AI prompting skills but not academic performance — https://www.nature.com/articles/s41598-026-81859-2\nEvidence: Bridging GenAI policy and practice: Brief instruction improves learning-oriented prompting in an introductory programming course — https://arxiv.org/abs/2602.16033",
-      "date_published": "2026-11-28T14:29:33Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-81859-2",
-      "id": "urn:rase:ai:record:RSI-REC-c71e94998f67e1df380a0731",
-      "summary": "The November 28 accepted journal publication reports persistent prompting improvements and no between-condition final-exam difference, following an earlier preprint.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Prompting-instruction trial published in Scientific Reports",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/learning-oriented-genai-prompting-instruction-study"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-28"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "LeMat-GenBench: a unified evaluation framework for crystal generative models",
-            "url": "https://www.nature.com/articles/s41524-026-02342-0"
-          },
-          {
-            "kind": "primary",
-            "title": "LeMat-GenBench official README",
-            "url": "https://raw.githubusercontent.com/LeMaterial/lemat-genbench/main/README.md"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The November 28 accepted article describes the existing evaluation framework. Earlier preprint and software dates are not retimed; affected historical stability rankings remain provisional under the maintainer warning.\n\nVerified development date: 2026-11-28 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-29T01:27:08Z.\nEvidence: LeMat-GenBench: a unified evaluation framework for crystal generative models — https://www.nature.com/articles/s41524-026-02342-0\nEvidence: LeMat-GenBench official README — https://raw.githubusercontent.com/LeMaterial/lemat-genbench/main/README.md",
-      "date_published": "2026-11-29T01:27:08Z",
-      "external_url": "https://www.nature.com/articles/s41524-026-02342-0",
-      "id": "urn:rase:ai:record:RSI-REC-591fc1c9db37ddd7c336e690",
-      "summary": "The November 28 accepted article describes the existing evaluation framework. Earlier preprint and software dates are not retimed; affected historical stability rankings remain provisional under the maintainer warning.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "LeMat-GenBench receives accepted journal publication",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/lemat-genbench-crystal-generator-benchmarking-research"
     }
   ],
   "language": "en",
