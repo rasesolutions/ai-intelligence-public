@@ -20,6 +20,36 @@
         "sources": [
           {
             "kind": "primary",
+            "title": "Anthropic Claude5.6release",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic released Sonnet5.6 for well-scoped coding,analysis and enterprise work. The launch announcement makes it the default model on Claude’s Free plan,while API usage remains a separately metered service.\n\nVerified development date: 2026-12-21 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-23T14:05:36Z.\nEvidence: Anthropic Claude5.6release — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date_published": "2026-12-23T14:05:36Z",
+      "external_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "id": "urn:rase:ai:record:RSI-REC-ceace629beac5fe2f083e979",
+      "summary": "Anthropic released Sonnet5.6 for well-scoped coding,analysis and enterprise work. The launch announcement makes it the default model on Claude’s Free plan,while API usage remains a separately metered service.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Claude Sonnet 5.6 adds a new option for coding and analysis",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/claude-sonnet-5-6"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-21"
+        },
+        "sources": [
+          {
+            "kind": "primary",
             "title": "OpenAI news index",
             "url": "https://openai.com/news/"
           }
@@ -38,6 +68,36 @@
       ],
       "title": "OpenAI introduces Voyager for selected research and enterprise partnerships",
       "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/openai-voyager-partnership-program"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-21"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Anthropic Claude5.6release",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Anthropic released Opus5.6 for long-running coding and knowledge work. Its current documentation adds a model-specific retention prerequisite and migration requirements that teams should review before moving existing traffic.\n\nVerified development date: 2026-12-21 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-23T14:05:36Z.\nEvidence: Anthropic Claude5.6release — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "date_published": "2026-12-23T14:05:36Z",
+      "external_url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "id": "urn:rase:ai:record:RSI-REC-749fd70cea64986818b4afc2",
+      "summary": "Anthropic released Opus5.6 for long-running coding and knowledge work. Its current documentation adds a model-specific retention prerequisite and migration requirements that teams should review before moving existing traffic.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Claude Opus 5.6 adds a new option for coding and analysis",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/claude-opus-5-6"
     },
     {
       "_rase": {
@@ -1448,66 +1508,6 @@
       ],
       "title": "Study combines graph relationships and language representations to examine deceptive content",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/hybrid-gnn-llm-fake-review-and-misinformation-research"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-29"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Seven brain-tumour segmentation architectures compared under a shared training pipeline",
-            "url": "https://www.nature.com/articles/s41598-026-79321-4"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "An accepted study compares brain-tumour segmentation models under one training pipeline, exposing tradeoffs beyond model size.\n\nVerified development date: 2026-11-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T14:12:56Z.\nEvidence: Seven brain-tumour segmentation architectures compared under a shared training pipeline — https://www.nature.com/articles/s41598-026-79321-4",
-      "date_published": "2026-11-30T14:12:56Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-79321-4",
-      "id": "urn:rase:ai:record:RSI-REC-ac10e1591def8731eea517b9",
-      "summary": "An accepted study compares brain-tumour segmentation models under one training pipeline, exposing tradeoffs beyond model size.",
-      "tags": [
-        "Healthcare, biotechnology & medical AI"
-      ],
-      "title": "MRI study compares accuracy with the computational cost of seven architectures",
-      "url": "https://rasesolutions.com/ai/healthcare-biotechnology-medical-ai/mri-segmentation-accuracy-and-compute-comparison"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-29"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Synthetic packet-level V2V cybersecurity dataset — accepted Scientific Reports publication",
-            "url": "https://www.nature.com/articles/s41598-026-80706-8"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "An accepted study evaluates a controlled synthetic vehicle-to-vehicle security dataset; it does not establish detection performance on real road traffic.\n\nVerified development date: 2026-11-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T01:11:24Z.\nEvidence: Synthetic packet-level V2V cybersecurity dataset — accepted Scientific Reports publication — https://www.nature.com/articles/s41598-026-80706-8",
-      "date_published": "2026-11-30T01:11:24Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-80706-8",
-      "id": "urn:rase:ai:record:RSI-REC-298d788d20ca288f3da59ab0",
-      "summary": "An accepted study evaluates a controlled synthetic vehicle-to-vehicle security dataset; it does not establish detection performance on real road traffic.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Synthetic V2V dataset study separates simulation features from deployment evidence",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/synthetic-v2v-cybersecurity-packet-dataset"
     }
   ],
   "language": "en",
