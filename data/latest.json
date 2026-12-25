@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "significant_update",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-23"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "OpenAI ChatGPT release notes for November 18, 2026",
+            "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "OpenAI added generated audio to ChatGPT and Codex, with text prompts controlling effects, ambience and scripted speech. Access requires an eligible paid plan; the feature is not an audio-editing API.\n\nVerified development date: 2026-12-23 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-25T01:21:33Z.\nEvidence: OpenAI ChatGPT release notes for November 18, 2026 — https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "date_published": "2026-12-25T01:21:33Z",
+      "external_url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "id": "urn:rase:ai:record:RSI-REC-05b2a4463bd5b406f37e0771",
+      "summary": "OpenAI added generated audio to ChatGPT and Codex, with text prompts controlling effects, ambience and scripted speech. Access requires an eligible paid plan; the feature is not an audio-editing API.",
+      "tags": [
+        "Generative video, audio, images, design & creative tools"
+      ],
+      "title": "ChatGPT and Codex add text-to-sound creation for paid users",
+      "url": "https://rasesolutions.com/ai/generative-video-audio-images-design-creative-tools/sound-generation-in-chatgpt-and-codex"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -128,6 +158,36 @@
       ],
       "title": "Physicists describe an AI-assisted theoretical model of accelerated expansion",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/gpt-ada-assisted-m-theory-cosmology-preprint"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-21"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Security oversight assessment",
+            "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Google DeepMind described a hybrid monitor that checks agent actions before execution. Its assessment combines rule-based checks, targeted model reasoning and session state; it does not establish universal protection or general standalone access.\n\nVerified development date: 2026-12-21 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-25T01:21:33Z.\nEvidence: Security oversight assessment — https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "date_published": "2026-12-25T01:21:33Z",
+      "external_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "id": "urn:rase:ai:record:RSI-REC-550594f52cb7c18bcca1f892",
+      "summary": "Google DeepMind described a hybrid monitor that checks agent actions before execution. Its assessment combines rule-based checks, targeted model reasoning and session state; it does not establish universal protection or general standalone access.",
+      "tags": [
+        "AI security, safety, governance & emerging research"
+      ],
+      "title": "Google reports an execution-time oversight layer for coding agents",
+      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/google-deepmind-security-oversight-agent"
     },
     {
       "_rase": {
@@ -1448,66 +1508,6 @@
       ],
       "title": "Ai2 releases Olmicro base models and intermediate training checkpoints",
       "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/olmicro-open-base-model-suite"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-29"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Factors influencing college students’ behavioral intention to use generative AI tools",
-            "url": "https://www.nature.com/articles/s41598-026-82118-0"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "A survey-based study examines technology-adoption intentions among Chinese college students; it does not measure learning gains.\n\nVerified development date: 2026-11-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T14:12:56Z.\nEvidence: Factors influencing college students’ behavioral intention to use generative AI tools — https://www.nature.com/articles/s41598-026-82118-0",
-      "date_published": "2026-11-30T14:12:56Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-82118-0",
-      "id": "urn:rase:ai:record:RSI-REC-4e3ea02aa65b103adaaa76fd",
-      "summary": "A survey-based study examines technology-adoption intentions among Chinese college students; it does not measure learning gains.",
-      "tags": [
-        "Education, research & scientific discovery"
-      ],
-      "title": "Student survey examines factors associated with intentions to use generative AI",
-      "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/college-genai-adoption-intention-survey"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-29"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Hybrid GNN–LLM model for fake review and misinformation detection — Scientific Reports",
-            "url": "https://www.nature.com/articles/s41598-026-79709-2"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "A hybrid graph and language-model study examines deceptive reviews and misinformation in research datasets, without establishing a ready-to-buy moderation service.\n\nVerified development date: 2026-11-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T01:11:24Z.\nEvidence: Hybrid GNN–LLM model for fake review and misinformation detection — Scientific Reports — https://www.nature.com/articles/s41598-026-79709-2",
-      "date_published": "2026-11-30T01:11:24Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-79709-2",
-      "id": "urn:rase:ai:record:RSI-REC-cf252d16f4b49b9591c702da",
-      "summary": "A hybrid graph and language-model study examines deceptive reviews and misinformation in research datasets, without establishing a ready-to-buy moderation service.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Study combines graph relationships and language representations to examine deceptive content",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/hybrid-gnn-llm-fake-review-and-misinformation-research"
     }
   ],
   "language": "en",
