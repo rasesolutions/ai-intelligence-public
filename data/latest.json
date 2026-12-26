@@ -11,6 +11,36 @@
   "items": [
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-26"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Ant Group Ling-3.3-flash issuer release via Business Wire/Ritzau",
+            "url": "https://via.ritzau.dk/pressemeddelelse/15370489/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=90456"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Ant Group announced Ling-3.3-flash on December26. The model accepts text, images and video and produces text; its public checkpoint is labeled MIT. Self-hosting requires specialist infrastructure, not just a consumer app account.\n\nVerified development date: 2026-12-26 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-26T14:12:54Z.\nEvidence: Ant Group Ling-3.3-flash issuer release via Business Wire/Ritzau — https://via.ritzau.dk/pressemeddelelse/15370489/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=90456",
+      "date_published": "2026-12-26T14:12:54Z",
+      "external_url": "https://via.ritzau.dk/pressemeddelelse/15370489/ant-group-open-sources-ling-33-flash-with-major-agentic-gains-and-up-to-275x-throughput-at-the-same-model-scale?lang=en&publisherId=90456",
+      "id": "urn:rase:ai:record:RSI-REC-c460b25ff10bc462246efca8",
+      "summary": "Ant Group announced Ling-3.3-flash on December26. The model accepts text, images and video and produces text; its public checkpoint is labeled MIT. Self-hosting requires specialist infrastructure, not just a consumer app account.",
+      "tags": [
+        "Foundation models, assistants & multimodal AI"
+      ],
+      "title": "Ant Group announces Ling-3.3-flash with downloadable multimodal weights",
+      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/ling-3-3-flash"
+    },
+    {
+      "_rase": {
         "event_type": "significant_update",
         "original_event_date": {
           "certainty": "verified",
@@ -1478,36 +1508,6 @@
       ],
       "title": "Perspective argues for evaluating interacting AI agents as an ecosystem",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/patchwork-agi-safety-framework"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-30"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "AI-realised DC-DC converter optimization study",
-            "url": "https://www.nature.com/articles/s44172-026-00828-9"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "A research workflow accelerates component modelling for multi-objective DC-DC converter optimization, according to its authors.\n\nVerified development date: 2026-11-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-01T01:08:18Z.\nEvidence: AI-realised DC-DC converter optimization study — https://www.nature.com/articles/s44172-026-00828-9",
-      "date_published": "2026-12-01T01:08:18Z",
-      "external_url": "https://www.nature.com/articles/s44172-026-00828-9",
-      "id": "urn:rase:ai:record:RSI-REC-3533e9f552a97667c11390d4",
-      "summary": "A research workflow accelerates component modelling for multi-objective DC-DC converter optimization, according to its authors.",
-      "tags": [
-        "Transportation, manufacturing, agriculture & energy"
-      ],
-      "title": "Researchers apply neural-operator surrogates to fuel-cell converter design",
-      "url": "https://rasesolutions.com/ai/transportation-manufacturing-agriculture-energy/neural-operator-fuel-cell-converter-optimization"
     }
   ],
   "language": "en",
