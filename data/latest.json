@@ -41,6 +41,36 @@
     },
     {
       "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-25"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "NEDO physical-AI research implementation decision",
+            "url": "https://www.nedo.go.jp/koubo/CD3_100447.html"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "NEDO selected Sakana AI for a research program on language and world models for physical AI. The company connects the work to its existing Sawara development plan. This is a research selection,not confirmation that new models are available.\n\nVerified development date: 2026-12-25 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-27T01:05:06Z.\nEvidence: NEDO physical-AI research implementation decision — https://www.nedo.go.jp/koubo/CD3_100447.html",
+      "date_published": "2026-12-27T01:05:06Z",
+      "external_url": "https://www.nedo.go.jp/koubo/CD3_100447.html",
+      "id": "urn:rase:ai:record:RSI-REC-67a97f01dd303b7c0cc35554",
+      "summary": "NEDO selected Sakana AI for a research program on language and world models for physical AI. The company connects the work to its existing Sawara development plan. This is a research selection,not confirmation that new models are available.",
+      "tags": [
+        "AI infrastructure, hardware & open-source"
+      ],
+      "title": "NEDO selects Sakana AI for physical-AI model research",
+      "url": "https://rasesolutions.com/ai/ai-infrastructure-hardware-open-source/sakana-sawara-and-physical-ai-model-research"
+    },
+    {
+      "_rase": {
         "event_type": "significant_update",
         "original_event_date": {
           "certainty": "verified",
@@ -1478,36 +1508,6 @@
       ],
       "title": "Mistral releases Clipstral for image, video and text retrieval",
       "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/mistral-multimodal-embed-clipstral"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-30"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Patchwork AGI: a safety framework",
-            "url": "https://www.nature.com/articles/s41467-026-79141-0"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "A proposed safety framework considers risks arising from coordination among multiple AI agents rather than individual models alone.\n\nVerified development date: 2026-11-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-11-30T14:12:56Z.\nEvidence: Patchwork AGI: a safety framework — https://www.nature.com/articles/s41467-026-79141-0",
-      "date_published": "2026-11-30T14:12:56Z",
-      "external_url": "https://www.nature.com/articles/s41467-026-79141-0",
-      "id": "urn:rase:ai:record:RSI-REC-c8baf58190a3e185de166df0",
-      "summary": "A proposed safety framework considers risks arising from coordination among multiple AI agents rather than individual models alone.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Perspective argues for evaluating interacting AI agents as an ecosystem",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/patchwork-agi-safety-framework"
     }
   ],
   "language": "en",
