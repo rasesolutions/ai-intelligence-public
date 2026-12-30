@@ -15,6 +15,36 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-30"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World",
+            "url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Xiaomi announced a robot foundation model for instruction-following manipulation. Its demonstrations cover factory and household settings; public model and API access are planned rather than established.\n\nVerified development date: 2026-12-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-30T14:12:46Z.\nEvidence: Xiaomi-Robotics-2: A Generalist Robot Foundation Model for the Real World — https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "date_published": "2026-12-30T14:12:46Z",
+      "external_url": "https://robotics.xiaomi.com/xiaomi-robotics-2.html",
+      "id": "urn:rase:ai:record:RSI-REC-396fe825e6ba94b80c045092",
+      "summary": "Xiaomi announced a robot foundation model for instruction-following manipulation. Its demonstrations cover factory and household settings; public model and API access are planned rather than established.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Xiaomi introduces Robotics-2 with public model and API access still planned",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/xiaomi-robotics-2"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-12-26"
         },
         "sources": [
@@ -1478,36 +1508,6 @@
       ],
       "title": "Small benchmark separates answer accuracy from self-grading reliability",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/llm-answer-accuracy-and-self-assessment-study"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-30"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Mistral Multimodal Embed announcement",
-            "url": "https://mistral.ai/news/mistral-multimodal-embed/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "An open-weight embedding model places visual and text inputs in a shared space for search, classification and media curation.\n\nVerified development date: 2026-11-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-01T01:08:18Z.\nEvidence: Mistral Multimodal Embed announcement — https://mistral.ai/news/mistral-multimodal-embed/",
-      "date_published": "2026-12-01T01:08:18Z",
-      "external_url": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "id": "urn:rase:ai:record:RSI-REC-3528853f878076807d498819",
-      "summary": "An open-weight embedding model places visual and text inputs in a shared space for search, classification and media curation.",
-      "tags": [
-        "Foundation models, assistants & multimodal AI"
-      ],
-      "title": "Mistral releases Clipstral for image, video and text retrieval",
-      "url": "https://rasesolutions.com/ai/foundation-models-assistants-multimodal-ai/mistral-multimodal-embed-clipstral"
     }
   ],
   "language": "en",
