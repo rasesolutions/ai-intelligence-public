@@ -1,6 +1,6 @@
 {
-  "captured_at_utc": "2026-12-27T01:07:26Z",
-  "content_sha256": "8d5793378923fa3a124b574e79feef76f0e2539a58139ed8a6ccc858cccd6532",
+  "captured_at_utc": "2026-12-30T14:14:36Z",
+  "content_sha256": "93ac5e1d5f2ee6a284997e95367b65a5a0f8acead5c61d781ef614572775ba48",
   "date_bounds": {
     "earliest": {
       "certainty": "verified",
@@ -10,7 +10,7 @@
     "latest": {
       "certainty": "verified",
       "precision": "day",
-      "value": "2026-12-26"
+      "value": "2026-12-30"
     }
   },
   "item_count": 50,
