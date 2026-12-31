@@ -105,6 +105,36 @@
         "original_event_date": {
           "certainty": "verified",
           "precision": "day",
+          "value": "2026-12-29"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "AGIBOT unveils NORA concept humanoid",
+            "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "AGIBOT introduced NORA for entertainment and retail interactions. The unveiled system is a concept model; a commercial version is expected in 2027.\n\nVerified development date: 2026-12-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-31T14:09:34Z.\nEvidence: AGIBOT unveils NORA concept humanoid — https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "date_published": "2026-12-31T14:09:34Z",
+      "external_url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+      "id": "urn:rase:ai:record:RSI-REC-3e15872fb2cc784b1f3a681c",
+      "summary": "AGIBOT introduced NORA for entertainment and retail interactions. The unveiled system is a concept model; a commercial version is expected in 2027.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "AGIBOT unveils NORA concept robot for audience interaction",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/agibot-nora"
+    },
+    {
+      "_rase": {
+        "event_type": "announcement",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
           "value": "2026-12-26"
         },
         "sources": [
@@ -1478,36 +1508,6 @@
       ],
       "title": "Nature Methods publishes LUNA tissue-reconstruction research",
       "url": "https://rasesolutions.com/ai/education-research-scientific-discovery/luna-generative-tissue-reconstruction"
-    },
-    {
-      "_rase": {
-        "event_type": "public_release",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-12-01"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "AWS Assurance general-availability announcement",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "AWS Assurance is generally available for collecting cloud evidence and mapping it to compliance controls. It supports audit preparation; its findings do not constitute an audit opinion or regulatory certification.\n\nVerified development date: 2026-12-01 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-02T01:09:18Z.\nEvidence: AWS Assurance general-availability announcement — https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
-      "date_published": "2026-12-02T01:09:18Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
-      "id": "urn:rase:ai:record:RSI-REC-d7794a188ee29c426491ab27",
-      "summary": "AWS Assurance is generally available for collecting cloud evidence and mapping it to compliance controls. It supports audit preparation; its findings do not constitute an audit opinion or regulatory certification.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "AWS launches Assurance for continuous cloud compliance evidence",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/aws-assurance-compliance-service"
     }
   ],
   "language": "en",
