@@ -41,6 +41,66 @@
     },
     {
       "_rase": {
+        "event_type": "public_release",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-30"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "Alibaba Cloud Token Plan product updates",
+            "url": "https://help.aliyun.com/en/model-studio/token-plan-product-updates"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "Alibaba Cloud added Qwen-Image-3.5 image generation and editing to Token Plan Personal and Team editions on December30. Account and plan requirements still apply.\n\nVerified development date: 2026-12-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-31T01:09:12Z.\nEvidence: Alibaba Cloud Token Plan product updates — https://help.aliyun.com/en/model-studio/token-plan-product-updates",
+      "date_published": "2026-12-31T01:09:12Z",
+      "external_url": "https://help.aliyun.com/en/model-studio/token-plan-product-updates",
+      "id": "urn:rase:ai:record:RSI-REC-4c4ae994b86aaaf447ac011b",
+      "summary": "Alibaba Cloud added Qwen-Image-3.5 image generation and editing to Token Plan Personal and Team editions on December30. Account and plan requirements still apply.",
+      "tags": [
+        "Generative video, audio, images, design & creative tools"
+      ],
+      "title": "Qwen-Image-3.5 joins Alibaba Cloud Token Plan",
+      "url": "https://rasesolutions.com/ai/generative-video-audio-images-design-creative-tools/qwen-image-3-5"
+    },
+    {
+      "_rase": {
+        "event_type": "significant_update",
+        "original_event_date": {
+          "certainty": "verified",
+          "precision": "day",
+          "value": "2026-12-29"
+        },
+        "sources": [
+          {
+            "kind": "primary",
+            "title": "SiMa.ai and Seeing Machines planned CES2027 demonstration",
+            "url": "https://sima.ai/press-release/sima-ai-seeing-machines-physical-ai-ces-2027/"
+          }
+        ],
+        "summary_scope": "event",
+        "website_publication_scope": "profile",
+        "website_update_scope": "profile_first_publication"
+      },
+      "content_text": "SiMa.ai and Seeing Machines announced a planned CES2027 demonstration pairing Muon and Muon-Zero with Modalix hardware and Palette software. The January6-9show remains future,not a completed deployment.\n\nVerified development date: 2026-12-29 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-31T01:09:12Z.\nEvidence: SiMa.ai and Seeing Machines planned CES2027 demonstration — https://sima.ai/press-release/sima-ai-seeing-machines-physical-ai-ces-2027/",
+      "date_published": "2026-12-31T01:09:12Z",
+      "external_url": "https://sima.ai/press-release/sima-ai-seeing-machines-physical-ai-ces-2027/",
+      "id": "urn:rase:ai:record:RSI-REC-ccb3a125a0df420b6df7b4cb",
+      "summary": "SiMa.ai and Seeing Machines announced a planned CES2027 demonstration pairing Muon and Muon-Zero with Modalix hardware and Palette software. The January6-9show remains future,not a completed deployment.",
+      "tags": [
+        "Robotics, humanoids, household robots & physical AI"
+      ],
+      "title": "Seeing Machines and SiMa.ai plan Muon robotics demos at CES2027",
+      "url": "https://rasesolutions.com/ai/robotics-humanoids-household-robots-physical-ai/seeing-machines-muon-physical-ai-platform"
+    },
+    {
+      "_rase": {
         "event_type": "announcement",
         "original_event_date": {
           "certainty": "verified",
@@ -1448,66 +1508,6 @@
       ],
       "title": "AWS launches Assurance for continuous cloud compliance evidence",
       "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/aws-assurance-compliance-service"
-    },
-    {
-      "_rase": {
-        "event_type": "announcement",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-12-01"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Claude Managed Agents Bedrock preview announcement",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "The Bedrock preview runs stateful Claude agents with tools executing in a configured AWS environment. It offers managed execution for technical teams, with model and infrastructure charges still applying.\n\nVerified development date: 2026-12-01 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-02T01:09:18Z.\nEvidence: Claude Managed Agents Bedrock preview announcement — https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-      "date_published": "2026-12-02T01:09:18Z",
-      "external_url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
-      "id": "urn:rase:ai:record:RSI-REC-ce49ee64087178fbcda40863",
-      "summary": "The Bedrock preview runs stateful Claude agents with tools executing in a configured AWS environment. It offers managed execution for technical teams, with model and infrastructure charges still applying.",
-      "tags": [
-        "Autonomous agents, MCP & workflow automation"
-      ],
-      "title": "Claude Managed Agents enters preview on Amazon Bedrock",
-      "url": "https://rasesolutions.com/ai/autonomous-agents-mcp-workflow-automation/claude-managed-agents-for-amazon-bedrock"
-    },
-    {
-      "_rase": {
-        "event_type": "research_publication",
-        "original_event_date": {
-          "certainty": "verified",
-          "precision": "day",
-          "value": "2026-11-30"
-        },
-        "sources": [
-          {
-            "kind": "primary",
-            "title": "Answer accuracy and self-assessment reliability study",
-            "url": "https://www.nature.com/articles/s41598-026-79907-y"
-          }
-        ],
-        "summary_scope": "event",
-        "website_publication_scope": "profile",
-        "website_update_scope": "profile_first_publication"
-      },
-      "content_text": "An exploratory study finds that correctness and subsequent self-grading can diverge when models are given reference answers.\n\nVerified development date: 2026-11-30 (day precision).\nFirst published in the Rase catalog (profile): 2026-12-01T01:08:18Z.\nEvidence: Answer accuracy and self-assessment reliability study — https://www.nature.com/articles/s41598-026-79907-y",
-      "date_published": "2026-12-01T01:08:18Z",
-      "external_url": "https://www.nature.com/articles/s41598-026-79907-y",
-      "id": "urn:rase:ai:record:RSI-REC-f7e08f8df14408fa2ac54a4e",
-      "summary": "An exploratory study finds that correctness and subsequent self-grading can diverge when models are given reference answers.",
-      "tags": [
-        "AI security, safety, governance & emerging research"
-      ],
-      "title": "Small benchmark separates answer accuracy from self-grading reliability",
-      "url": "https://rasesolutions.com/ai/ai-security-safety-governance-emerging-research/llm-answer-accuracy-and-self-assessment-study"
     }
   ],
   "language": "en",
